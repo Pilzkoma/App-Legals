@@ -33,7 +33,7 @@ Prüfe in den iPhone-Einstellungen unter *Mitteilungen → Rhabbits*, ob Mitteil
 
 ## Rechtliches
 
-[Datenschutzerklärung](privacy-policy.md) · [Nutzungsbedingungen](terms.md) · [Impressum](impressum.md)
+[Datenschutzerklärung](privacy-policy.md) · [Nutzungsbedingungen](terms.md)
 
 ---
 
@@ -45,4 +45,4 @@ Questions, bugs or feature requests? Email **pilzkoma@gmail.com** and include yo
 
 **Your data:** *Profile → Export my data* creates a JSON file with all data for your account. *Profile → Delete Account* deletes your account and all data permanently.
 
-[Privacy Policy](privacy-policy-en.md) · [Terms of Use](terms-en.md) · [Impressum](impressum.md)
+[Privacy Policy](privacy-policy-en.md) · [Terms of Use](terms-en.md)

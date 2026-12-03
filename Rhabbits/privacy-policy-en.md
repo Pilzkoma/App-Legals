@@ -7,7 +7,6 @@ This privacy policy explains what data the **Rhabbits** app ("the app") processe
 ## Controller
 
 Lasse Westphal
-[ADDRESS]
 Email: pilzkoma@gmail.com
 
 ## 1. In short

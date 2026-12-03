@@ -4,7 +4,7 @@
 
 These terms govern your use of the **Rhabbits** app and its online features ("the service"). The German version is the binding one.
 
-**Provider:** Lasse Westphal, [ADDRESS], email: pilzkoma@gmail.com ("we", "us").
+**Provider:** Lasse Westphal, email: pilzkoma@gmail.com ("we", "us").
 
 ## 1. Scope and relationship to Apple
 

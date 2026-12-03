@@ -6,7 +6,6 @@ Diese Datenschutzerklärung beschreibt, welche Daten die App **Rhabbits** (im Fo
 
 ## Verantwortlich
 Lasse Westphal
-[ADRESSE]
 E-Mail: pilzkoma@gmail.com
 
 ## 1. Kurz gesagt

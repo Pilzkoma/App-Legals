@@ -4,7 +4,7 @@
 
 Diese Nutzungsbedingungen regeln die Nutzung der App **Rhabbits** und der dazugehörigen Online-Funktionen (im Folgenden „der Dienst“).
 
-**Anbieter:** Lasse Westphal, [ADRESSE], E-Mail: pilzkoma@gmail.com (im Folgenden „wir“).
+**Anbieter:** Lasse Westphal, E-Mail: pilzkoma@gmail.com (im Folgenden „wir“).
 
 ## 1. Geltung und Verhältnis zu Apple
 
