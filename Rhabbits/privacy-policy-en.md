@@ -6,9 +6,9 @@ This privacy policy explains what data the **Rhabbits** app ("the app") processe
 
 ## Controller
 
-[NAME]
+Lasse Westphal
 [ADDRESS]
-Email: [E-MAIL]
+Email: pilzkoma@gmail.com
 
 ## 1. In short
 
@@ -105,7 +105,7 @@ Much of this works directly in the app:
 - **Rectification:** edit habits, change your animal.
 - **Erasure:** delete habits or use *Profile → Delete Account*.
 
-For anything else, such as changing your display name or getting a copy of your reports, email [E-MAIL].
+For anything else, such as changing your display name or getting a copy of your reports, email pilzkoma@gmail.com.
 
 You also have the right to lodge a complaint with a **data protection supervisory authority** (Art. 77 GDPR), for example in the country where you live.
 
@@ -119,4 +119,4 @@ If the app's features or data flows change, this policy will be updated. The cur
 
 ## 11. Contact
 
-[E-MAIL]
+pilzkoma@gmail.com

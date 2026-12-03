@@ -2,7 +2,7 @@
 
 Fragen, Fehler oder Wünsche zur App? Schreib einfach eine E-Mail:
 
-**E-Mail:** [E-MAIL]
+**E-Mail:** pilzkoma@gmail.com
 
 Bitte gib nach Möglichkeit an:
 - dein iPhone-Modell und die iOS-Version
@@ -39,7 +39,7 @@ Prüfe in den iPhone-Einstellungen unter *Mitteilungen → Rhabbits*, ob Mitteil
 
 # Rhabbits – Support (English)
 
-Questions, bugs or feature requests? Email **[E-MAIL]** and include your iPhone model, iOS version, app version and steps to reproduce the issue. **Reports of objectionable content or users are reviewed within 24 hours.**
+Questions, bugs or feature requests? Email **pilzkoma@gmail.com** and include your iPhone model, iOS version, app version and steps to reproduce the issue. **Reports of objectionable content or users are reviewed within 24 hours.**
 
 **Report or block someone:** long-press the person anywhere in the app and choose "Report…" or "Block". Report a challenge from its menu (•••).
 

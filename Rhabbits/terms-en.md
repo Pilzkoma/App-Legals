@@ -4,7 +4,7 @@
 
 These terms govern your use of the **Rhabbits** app and its online features ("the service"). The German version is the binding one.
 
-**Provider:** [NAME], [ADDRESS], email: [E-MAIL] ("we", "us").
+**Provider:** Lasse Westphal, [ADDRESS], email: pilzkoma@gmail.com ("we", "us").
 
 ## 1. Scope and relationship to Apple
 
@@ -52,7 +52,7 @@ This applies to everything others can see: display names, habit and challenge ti
 
 ## 7. Reporting, blocking and moderation
 
-7.1 **Reporting:** Long-press a person in the app and choose "Report…", or report a challenge from its menu. You can also email [E-MAIL]. Please describe which content is affected and why it violates these terms or the law.
+7.1 **Reporting:** Long-press a person in the app and choose "Report…", or report a challenge from its menu. You can also email pilzkoma@gmail.com. Please describe which content is affected and why it violates these terms or the law.
 
 7.2 **Blocking:** You can block anyone. You then no longer see each other in friends, feed and rankings, and they can't send you requests.
 
@@ -94,4 +94,4 @@ How we process your data is described in the [Privacy Policy](privacy-policy-en.
 
 ## 13. Contact
 
-**Point of contact** for users and authorities, including under Articles 11 and 12 of the Digital Services Act: [E-MAIL]. You can write to us in German or English.
+**Point of contact** for users and authorities, including under Articles 11 and 12 of the Digital Services Act: pilzkoma@gmail.com. You can write to us in German or English.

@@ -5,10 +5,9 @@
 Diese Datenschutzerklärung beschreibt, welche Daten die App **Rhabbits** (im Folgenden „die App“) verarbeitet, wer sie sehen kann, wo sie gespeichert werden und welche Rechte du hast.
 
 ## Verantwortlich
-
-[NAME]
+Lasse Westphal
 [ADRESSE]
-E-Mail: [E-MAIL]
+E-Mail: pilzkoma@gmail.com
 
 ## 1. Kurz gesagt
 
@@ -107,7 +106,7 @@ Vieles davon geht direkt in der App:
 - **Berichtigung:** Habits bearbeiten, Tier ändern.
 - **Löschung:** Habits löschen oder *Profil → Konto löschen*.
 
-Für alles Weitere, etwa eine Änderung deines Anzeigenamens oder eine Kopie deiner Meldungen, genügt eine E-Mail an [E-MAIL].
+Für alles Weitere, etwa eine Änderung deines Anzeigenamens oder eine Kopie deiner Meldungen, genügt eine E-Mail an pilzkoma@gmail.com.
 
 Du hast außerdem das Recht, dich bei einer **Datenschutz-Aufsichtsbehörde** zu beschweren (Art. 77 DSGVO), etwa bei der Behörde deines Wohnorts.
 
@@ -121,4 +120,4 @@ Es findet kein Profiling und keine automatisierte Entscheidung im Sinne von Art.
 
 ## 11. Kontakt
 
-[E-MAIL]
+pilzkoma@gmail.com

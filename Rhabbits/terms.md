@@ -4,7 +4,7 @@
 
 Diese Nutzungsbedingungen regeln die Nutzung der App **Rhabbits** und der dazugehörigen Online-Funktionen (im Folgenden „der Dienst“).
 
-**Anbieter:** [NAME], [ADRESSE], E-Mail: [E-MAIL] (im Folgenden „wir“).
+**Anbieter:** Lasse Westphal, [ADRESSE], E-Mail: pilzkoma@gmail.com (im Folgenden „wir“).
 
 ## 1. Geltung und Verhältnis zu Apple
 
@@ -52,7 +52,7 @@ Das gilt für alles, was andere sehen: Anzeigenamen, Habit- und Challenge-Titel 
 
 ## 7. Melden, Blockieren und Moderation
 
-7.1 **Melden:** Halte eine Person in der App gedrückt und wähle „Melden …“, oder melde eine Challenge über ihr Menü. Du kannst uns auch an [E-MAIL] schreiben. Beschreibe dabei möglichst genau, welcher Inhalt betroffen ist und warum er gegen diese Bedingungen oder geltendes Recht verstößt.
+7.1 **Melden:** Halte eine Person in der App gedrückt und wähle „Melden …“, oder melde eine Challenge über ihr Menü. Du kannst uns auch an pilzkoma@gmail.com schreiben. Beschreibe dabei möglichst genau, welcher Inhalt betroffen ist und warum er gegen diese Bedingungen oder geltendes Recht verstößt.
 
 7.2 **Blockieren:** Du kannst jede Person blockieren. Ihr seht euch dann nicht mehr in Freunden, Feed und Ranglisten, und sie kann dir keine Anfragen mehr schicken.
 
@@ -94,4 +94,4 @@ Wie wir deine Daten verarbeiten, steht in der [Datenschutzerklärung](privacy-po
 
 ## 13. Kontakt
 
-**Kontaktstelle** für Nutzer und Behörden, auch nach Art. 11 und 12 des Digital Services Act: [E-MAIL]. Du kannst uns auf Deutsch oder Englisch schreiben.
+**Kontaktstelle** für Nutzer und Behörden, auch nach Art. 11 und 12 des Digital Services Act: pilzkoma@gmail.com. Du kannst uns auf Deutsch oder Englisch schreiben.

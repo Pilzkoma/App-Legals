@@ -2,17 +2,17 @@
 
 **Angaben gemäß § 5 DDG**
 
-[NAME]
+Lasse Westphal
 [ADRESSE]
 
 **Kontakt**
-E-Mail: [E-MAIL]
+E-Mail: pilzkoma@gmail.com
 
 **Verantwortlich für die App Rhabbits**
-[NAME], Anschrift wie oben
+Lasse Westphal, Anschrift wie oben
 
 **Kontaktstelle nach dem Digital Services Act (Art. 11 und 12 DSA)**
-E-Mail: [E-MAIL] (Deutsch oder Englisch)
+E-Mail: pilzkoma@gmail.com (Deutsch oder Englisch)
 
 **Verbraucherstreitbeilegung**
 Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
