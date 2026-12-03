@@ -38,6 +38,8 @@ Bei einer Mehrspieler-Runde, die du aktiv erstellst oder der du beitrittst, taus
 - vom Host: die Rundeneinrichtung (Platz mit Abschlägen, Spielmodus, Spieler und Teams)
 - während der Runde: Schläge, Putts, Fairway- und Grün-Treffer je Loch; im Turniermodus deine abgegebenen Karteneinträge
 
+Solange du ein Spiel erstellt hast und auf Mitspieler wartest, sehen alle iPhones in der Nähe, die gerade ein Spiel suchen, deinen Namen und eine zufällige Kennung. Diese Kennung wird für jede neue Mehrspieler-Runde neu erzeugt und lässt keinen Rückschluss auf dein Gerät zu. Beitreten kann nur, wen du bestätigst.
+
 Jedes beteiligte iPhone speichert die Runde samt Spielerprofilen anschließend wie eine eigene Runde. Mitspieler können diese Daten dort selbst löschen. Der Austausch geschieht nur, solange ihr verbunden seid, Peer-to-Peer ohne Server.
 
 ### 2.5 Apple Health

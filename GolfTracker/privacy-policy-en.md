@@ -38,6 +38,8 @@ During a multiplayer round you actively create or join, the app exchanges direct
 - from the host: the round setup (course with tees, game mode, players and teams)
 - during the round: strokes, putts, fairway and green hits per hole; in tournament mode your handed-in card entries
 
+While you have created a game and are waiting for players, every nearby iPhone that is looking for a game sees your name and a random identifier. The identifier is created anew for every multiplayer round and can't be traced back to your device. Only people you approve can join.
+
 Every participating iPhone then keeps the round, including the player profiles, like one of its own rounds. Other players can delete this data on their device. The exchange only happens while you are connected, peer-to-peer without any server.
 
 ### 2.5 Apple Health
