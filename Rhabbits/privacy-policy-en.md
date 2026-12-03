@@ -86,7 +86,7 @@ We share no other personal data and sell no data.
 
 - **Your account and all account data** are kept until you delete your account: *Profile → Delete Account*. This deletes your profile, all habits, check-ins, feed entries, friendships, invitations, challenges you created with their leaderboards and your memberships in other challenges, then your Firebase account. Apple is asked to revoke the Sign in with Apple link.
 - **A single habit** is deleted together with all its check-ins and the feed entries about it. The same applies to your copy of a shared habit when you leave a challenge or close it as its creator.
-- **Feed entries** are deleted automatically after **30 days**.
+- **Feed entries** are no longer visible to anyone but you after **30 days** and are deleted automatically the next time you open the app.
 - **Blocks** that someone else placed on you remain after you delete your account, so that their protection keeps working.
 - **Reports** are kept for up to **12 months**, longer only when needed for an ongoing dispute.
 - **Email requests** are deleted once handled.

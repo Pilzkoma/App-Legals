@@ -87,7 +87,7 @@ Darüber hinaus geben wir keine personenbezogenen Daten weiter und verkaufen kei
 
 - **Konto und alle Kontodaten** bleiben gespeichert, bis du dein Konto löschst: *Profil → Konto löschen*. Dabei werden dein Profil, alle Habits, Check-ins, Feed-Einträge, Freundschaften, Einladungen, selbst erstellte Challenges samt Leaderboards und deine Mitgliedschaften in anderen Challenges gelöscht, danach dein Firebase-Konto. Apple wird gebeten, die Verknüpfung mit „Mit Apple anmelden“ aufzuheben.
 - **Ein einzelnes Habit** wird beim Löschen samt allen Check-ins und den Feed-Einträgen dazu gelöscht. Dasselbe gilt für dein Exemplar eines geteilten Habits, wenn du die Challenge verlässt oder sie als Ersteller schließt.
-- **Feed-Einträge** werden nach **30 Tagen** automatisch gelöscht.
+- **Feed-Einträge** sind nach **30 Tagen** für niemanden außer dir mehr sichtbar und werden beim nächsten Öffnen der App automatisch gelöscht.
 - **Blockierungen**, die eine andere Person gegen dich gesetzt hat, bleiben auch nach deiner Kontolöschung bestehen, damit der Schutz für diese Person wirkt.
 - **Meldungen** bewahren wir bis zu **12 Monate** auf, länger nur, wenn sie für einen laufenden Streitfall nötig sind.
 - **E-Mail-Anfragen** werden nach Abschluss der Bearbeitung gelöscht.
