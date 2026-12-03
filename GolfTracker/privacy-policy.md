@@ -6,7 +6,7 @@ Diese Datenschutzerklärung beschreibt, welche Daten die App **AllUnderPar – G
 
 ## Verantwortlich
 
-Lasse Pilz
+Lasse Westphal
 E-Mail: pilzkoma@gmail.com
 
 ## 1. Welche Daten verarbeitet die App?

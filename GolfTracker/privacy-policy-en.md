@@ -6,7 +6,7 @@ This privacy policy explains which data the app **AllUnderPar – Golf Scorecard
 
 ## Controller
 
-Lasse Pilz
+Lasse Westphal
 E-mail: pilzkoma@gmail.com
 
 ## 1. What data does the app process?
