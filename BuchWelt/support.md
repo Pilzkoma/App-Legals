@@ -2,7 +2,7 @@
 
 Fragen, Fehler oder Wünsche zur App? Schreib mir einfach eine E-Mail:
 
-**E-Mail:** [E-MAIL]
+**E-Mail:** pilzkoma@gmail.com
 
 Bitte gib nach Möglichkeit an:
 - dein iPhone-Modell und die iOS-Version
@@ -39,6 +39,6 @@ Prüfe, ob du auf beiden Geräten mit demselben Apple-Account in iCloud angemeld
 
 # BuchWelt – Support (English)
 
-Questions, bugs or feature requests? Email me at **[E-MAIL]** and include your iPhone model, iOS version, app version and steps to reproduce the issue.
+Questions, bugs or feature requests? Email me at **pilzkoma@gmail.com** and include your iPhone model, iOS version, app version and steps to reproduce the issue.
 
 [Privacy Policy](privacy-policy-en.md)
