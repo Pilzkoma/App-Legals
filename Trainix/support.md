@@ -19,8 +19,8 @@ Trainix synchronisiert über dein privates iCloud. Prüfe, ob du auf beiden Ger�
 **Wann schlägt die App vor, das Gewicht zu steigern?**
 Wenn du das Wiederholungsziel einer Übung zweimal hintereinander mit demselben Gewicht schaffst. Das Ziel (Standard: 12 Wiederholungen) stellst du pro Übung unter „Übung bearbeiten“ ein.
 
-**Was bedeutet „1RM“?**
-Das geschätzte Maximalgewicht für eine einzige Wiederholung. Trainix vergleicht Bestwerte damit, damit z. B. 10 × 40 kg und 6 × 45 kg fair gegeneinander zählen.
+**Was bedeutet „Maximalkraft“?**
+Das geschätzte Gewicht für eine einzige Wiederholung. Trainix vergleicht Bestwerte damit. So lassen sich 10 × 40 kg und 6 × 45 kg vergleichen.
 
 **Das Training erscheint doppelt in Apple Health.**
 Startest du das Training auf der Watch, speichert „Training beenden“ am iPhone kein zweites Workout. Dafür braucht Trainix in Health die Berechtigung, Workouts zu lesen (Health-App → Profilbild oben rechts → Apps → Trainix).
