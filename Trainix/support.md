@@ -31,6 +31,9 @@ Fotos bleiben nur auf deinem iPhone und sind in dessen Gerätesicherung enthalte
 **Wie sichere ich meine Daten?**
 Alles außer den Fotos liegt in deinem iCloud. Zusätzlich kannst du Trainings und Körpergewicht unter Einstellungen → Backup als CSV exportieren.
 
+**Wie lösche ich ein Training oder alle Daten?**
+Im Kalender wählst du den Tag und tippst auf „Training löschen“. Einen einzelnen Eintrag löschst du, indem du ihn gedrückt hältst. Alles auf einmal löschst du unter Einstellungen → „Alle Daten löschen“. Das gilt auf allen Geräten mit deinem iCloud. Workouts und Gewicht in Apple Health bleiben erhalten, die löschst du in der Health-App.
+
 ## Datenschutz
 
 [Datenschutzerklärung](privacy-policy.md)
