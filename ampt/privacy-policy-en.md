@@ -110,6 +110,16 @@ You can withdraw any consent at any time with effect for the future using the sw
 - **Local data** is removed when you delete the app.
 - **Email requests** are deleted once handled.
 
+### Deleting your account without the app
+
+If you can't or don't want to open the app, we delete your ampt account on request:
+
+1. Send an email to **pilzkoma@gmail.com** with the subject **"ampt – delete account"**.
+2. Say which service you sign in with (Apple or Google) and with which email address. If you chose "Hide My Email" with Apple, give the address shown in your ampt profile or your display name in ampt.
+3. We check that the request belongs to the account and delete it within **30 days**. You receive a confirmation by email.
+
+The same data is deleted as when deleting in the app (see above); nothing is kept, not even a copy for other purposes. Only the email correspondence about your request is deleted once handled. You can also ask to remove only some data without deleting your account, for example just weight and nutrition: say so in the email.
+
 ## 8. Minimum age
 
 The app is for people aged 16 and over. By signing in you confirm your age. If we learn that an account belongs to a younger person, we delete it.

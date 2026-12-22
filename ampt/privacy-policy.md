@@ -110,6 +110,16 @@ Jede Einwilligung kannst du jederzeit mit Wirkung für die Zukunft über die Sch
 - **Lokale Daten** werden beim Löschen der App entfernt.
 - **E-Mail-Anfragen** werden nach Abschluss der Bearbeitung gelöscht.
 
+### Konto löschen ohne die App
+
+Kannst oder willst du die App nicht mehr öffnen, löschen wir dein ampt-Konto auf Anfrage:
+
+1. Schreib eine E-Mail an **pilzkoma@gmail.com** mit dem Betreff **„ampt – Konto löschen“**.
+2. Gib an, mit welchem Dienst du dich anmeldest (Apple oder Google) und mit welcher E-Mail-Adresse. Hast du bei Apple „E-Mail-Adresse verbergen“ gewählt, nenne die Adresse, die in ampt in deinem Profil steht, oder deinen Anzeigenamen in ampt.
+3. Wir prüfen, dass die Anfrage zu dem Konto gehört, und löschen es innerhalb von **30 Tagen**. Du bekommst eine Bestätigung per E-Mail.
+
+Gelöscht werden dieselben Daten wie beim Löschen in der App (siehe oben); es bleibt nichts zurück, auch keine Kopie für andere Zwecke. Nur die E-Mail-Korrespondenz zu deiner Anfrage wird nach Abschluss gelöscht. Einzelne Daten kannst du auch ohne Löschung des Kontos entfernen lassen, etwa nur Gewicht und Ernährung: dann schreib das in die E-Mail.
+
 ## 8. Mindestalter
 
 Die App richtet sich an Personen ab 16 Jahren. Mit der Anmeldung bestätigst du dein Alter. Erfahren wir, dass ein Konto einer jüngeren Person gehört, löschen wir es.
