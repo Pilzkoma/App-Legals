@@ -1,6 +1,6 @@
 # Datenschutzerklärung — NotchFox
 
-**Stand:** 3. Dezember 2026
+**Stand:** 23. Dezember 2026
 
 NotchFox ist eine kostenlose Mac-App, die die Notch deines MacBooks zu einer Ablage mit Dateikonverter macht. Sie basiert auf dem Open-Source-Projekt Boring Notch.
 
@@ -34,7 +34,7 @@ Bei diesen Aufrufen wird technisch bedingt deine **IP-Adresse** an den jeweilige
 
 - **Albumcover:** Läuft Musik, lädt die App das Cover von der Adresse, die die Musik-App liefert, etwa von Spotify oder YouTube.
 - **Songtexte (nur wenn du sie in den Einstellungen einschaltest):** Titel und Interpret des aktuellen Songs gehen an LRCLIB (lrclib.net).
-- **Visualizer:** Die Standard-Animation lädt die App von LottieFiles (lottiefiles.com).
+- **Eigene Animationen (nur wenn du in den Einstellungen welche hinzufügst):** Die App lädt sie von der Adresse, die du dort einträgst.
 - **YouTube Music:** Die Verbindung zur YouTube-Music-Desktop-App läuft nur lokal auf deinem Mac (localhost).
 - **Updates (sobald aktiviert):** Die App prüft auf GitHub (github.com), ob es eine neue Version gibt. Lädst du ein Update, kommt es ebenfalls von GitHub.
 

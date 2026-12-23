@@ -1,6 +1,6 @@
 # Privacy Policy — Rhabbits
 
-**Last updated:** December 1, 2026
+**Last updated:** December 23, 2026
 
 This privacy policy explains what data the **Rhabbits** app ("the app") processes, who can see it, where it is stored and what rights you have. The German version is the binding one.
 
@@ -15,7 +15,7 @@ Email: pilzkoma@gmail.com
 - Your habits, check-ins and friendships are stored with **Google Firebase** in a data center in **Berlin, Germany** (region europe-west10).
 - The app uses **no tracking**, **no ads**, **no analytics tools** and **no server push notifications**. Your iPhone schedules reminders locally.
 - Your **display name**, **friend code**, **best current streak** and **badges** are visible to other users. Everything else is only visible to friends or members of shared challenges, as described below.
-- You can **export** your data in the app and **delete** your account with all its data.
+- You can **export** or **reset** your data in the app and **delete** your account with all its data.
 - The app is for people **aged 16 and over**.
 
 ## 2. What data does the app process?
@@ -84,6 +84,7 @@ We share no other personal data and sell no data.
 ## 6. Retention and deletion
 
 - **Your account and all account data** are kept until you delete your account: *Profile → Delete Account*. This deletes your profile, all habits, check-ins, feed entries, friendships, invitations, challenges you created with their leaderboards and your memberships in other challenges, then your Firebase account. Apple is asked to revoke the Sign in with Apple link.
+- **Reset without deleting your account:** *Profile → Reset my data* deletes all habits, check-ins, your feed entries, invitations you sent, challenges you created with their leaderboards and your memberships in other challenges. Your best current streak and your badges are set back to zero. Your account, display name, friendships and consent remain.
 - **A single habit** is deleted together with all its check-ins and the feed entries about it. The same applies to your copy of a shared habit when you leave a challenge or close it as its creator.
 - **Feed entries** are no longer visible to anyone but you after **30 days** and are deleted automatically the next time you open the app.
 - **Blocks** that someone else placed on you remain after you delete your account, so that their protection keeps working.
@@ -102,7 +103,7 @@ You have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 1
 Much of this works directly in the app:
 - **Access and portability:** *Profile → Export my data* creates a JSON file with all data stored for your account.
 - **Rectification:** edit habits, change your animal.
-- **Erasure:** delete habits or use *Profile → Delete Account*.
+- **Erasure:** delete habits, or use *Profile → Reset my data* or *Profile → Delete Account*.
 
 For anything else, such as changing your display name or getting a copy of your reports, email pilzkoma@gmail.com.
 

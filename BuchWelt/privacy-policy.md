@@ -1,8 +1,8 @@
 # Datenschutzerklärung – BuchWelt
 
-**Stand:** 1. Dezember 2026
+**Stand:** 23. Dezember 2026
 
-Diese Datenschutzerklärung beschreibt, welche Daten die App **BuchWelt** (im Folgenden „die App“) verarbeitet, wo sie gespeichert werden und welche Rechte du hast.
+Diese Datenschutzerklärung beschreibt, welche Daten die App **BuchWelt** (im Folgenden „die App“) verarbeitet, wo sie gespeichert werden und welche Rechte du hast. Sie gilt für iPhone und Android. Die Abschnitte 1 bis 6 beschreiben die iPhone-App; was auf Android anders ist, steht in Abschnitt 7.
 
 ## Verantwortlich
 
@@ -13,7 +13,7 @@ E-Mail: pilzkoma@gmail.com
 
 - Kein Konto, kein Login, kein BuchWelt-Server.
 - Deine Bibliothek liegt auf deinem iPhone und in deiner privaten iCloud. Der Anbieter hat darauf keinen Zugriff.
-- Kein Tracking, keine Werbung, keine Analyse-Tools, keine Drittanbieter-SDKs.
+- Kein Tracking, keine Werbung, keine Analyse-Tools. Die iPhone-App enthält keine Drittanbieter-SDKs, die Android-App nutzt Google ML Kit zum Scannen (siehe Abschnitt 7).
 - Um Bücher zu finden, fragt die App öffentliche Buchdatenbanken ab (Google Books, lobid.org, Open Library).
 - KI-Funktionen laufen standardmäßig mit Apple Intelligence auf deinem Gerät. Nur wenn du selbst einen eigenen API-Schlüssel hinterlegst und zustimmst, gehen Daten an den von dir gewählten KI-Anbieter.
 
@@ -22,7 +22,7 @@ E-Mail: pilzkoma@gmail.com
 Die App verarbeitet nur Daten, die du selbst eingibst oder scannst:
 
 - **Bibliothek:** Titel, Autor, ISBN, Cover-Link, Beschreibung, Seitenzahl, Lesestatus, aktuelle Seite, Bewertung, Genres, Sprache, Datum des Hinzufügens und Beendens
-- **Wunschliste:** Titel, Autor, ISBN, Cover-Link, Beschreibung, Sprache
+- **Wunschliste:** Titel, Autor, ISBN, Cover-Link, Beschreibung, Seitenzahl, Sprache
 - **Einstellungen:** Erinnerungs-Intervall, bevorzugte Buchsprache, gewählter KI-Anbieter
 - **Eigener KI-Schlüssel (optional):** liegt nur im Schlüsselbund (Keychain) dieses iPhones. Er wird nicht über iCloud synchronisiert und nie an den Anbieter der App übermittelt.
 - **Kamerabild:** Der Scanner wertet das Live-Bild auf dem Gerät aus, um Barcodes und ISBN zu erkennen. Fotos werden nicht gespeichert. Ein Cover-Foto entsteht nur, wenn du den Auslöser drückst (siehe 4.2 und 4.3).
@@ -43,11 +43,11 @@ Erinnerungen sind lokale Mitteilungen, die das iPhone selbst plant. Dafür werde
 ## 4. Netzwerk-Aufrufe und Empfänger
 
 ### 4.1 Buchdatenbanken
-Wenn du ein Buch scannst, eine ISBN eintippst, ein Cover fotografierst, „Entdecken“ öffnest oder die App fehlende Genres ergänzt, fragt sie diese Dienste ab:
+Wenn du ein Buch scannst, eine ISBN eintippst, ein Cover fotografierst, „Entdecken“ öffnest, KI-Empfehlungen für neue Bücher holst, ohne KI eine Buchbeschreibung lädst oder die App fehlende Genres ergänzt, fragt sie diese Dienste ab:
 
 | Dienst | Anbieter | Übermittelt |
 |---|---|---|
-| Google Books API | Google LLC, USA | ISBN oder Suchbegriff (Titel, Autor, Genre), Sprachfilter |
+| Google Books API | Google LLC, USA | ISBN oder Suchbegriff (Titel, Autor, Genre, auf dem Cover erkannter Text), Sprachfilter |
 | lobid.org | Hochschulbibliothekszentrum NRW (hbz), Köln | ISBN |
 | Open Library | Internet Archive, USA | ISBN |
 
@@ -74,7 +74,7 @@ Zusammenfassungen, Empfehlungen, der Buch-Chat und die Cover-Erkennung nutzen st
 ### 4.3 Eigener KI-Schlüssel (optional)
 In den Einstellungen kannst du einen eigenen API-Schlüssel für einen KI-Anbieter hinterlegen. Vor dem Speichern bittet die App um deine Zustimmung. Danach sendet sie für KI-Funktionen Daten **direkt von deinem iPhone** an den von dir gewählten Anbieter:
 
-- **Empfehlungen:** Titel, Autoren, Bewertungen und Kurzbeschreibungen deiner gelesenen Bücher, deine häufigsten Genres, gewählte Themen und deine Buchsprachen
+- **Empfehlungen:** Titel, Autoren, Bewertungen und Kurzbeschreibungen deiner gelesenen Bücher, deine häufigsten Genres, gewählte Themen, ein Buch, das du als Vergleich nennst, und deine Buchsprachen. Bei „Aus meinem Regal“ zusätzlich Titel, Autoren und Kurzbeschreibungen von bis zu zwölf ungelesenen Büchern aus deiner Bibliothek
 - **Zusammenfassung:** Titel, Autor und Klappentext des Buchs
 - **Buch-Chat:** Titel, Autor und Klappentext, deine Nachrichten und der bisherige Gesprächsverlauf
 - **Cover-Erkennung:** das Cover-Foto, verkleinert und ohne Standortdaten (nur bei Anbietern mit Bildverarbeitung; vor der ersten Übertragung fragt die App einmalig), sonst der auf dem Cover erkannte Text
@@ -113,7 +113,20 @@ Du kannst beide Berechtigungen jederzeit in den iOS-Einstellungen widerrufen. Oh
 - Beim Löschen der App werden alle lokalen Daten entfernt.
 - Für Buchdatenbanken und KI-Anbieter gelten deren Speicherfristen.
 
-## 7. Deine Rechte
+## 7. Besonderheiten der Android-App
+
+Verantwortlicher, Buchdatenbanken (4.1), KI-Anbieter bei eigenem Schlüssel (4.3) und Kamera-Nutzung sind gleich. Anders ist Folgendes:
+
+- **Speicherort:** Bibliothek und Wunschliste liegen nur in der lokalen App-Datenbank auf deinem Gerät. iCloud wird nicht genutzt, und es gibt keinen Abgleich zwischen Geräten.
+- **Google-Backup:** Hast du die Datensicherung in den Android-Einstellungen eingeschaltet, sichert Android die App-Daten in deinem Google-Konto und stellt sie bei einem Gerätewechsel wieder her. Der Anbieter der App hat darauf keinen Zugriff. KI-Schlüssel sind von der Sicherung ausgenommen. Es gilt die Datenschutzerklärung von Google.
+- **KI:** Es gibt keine KI auf dem Gerät. KI-Funktionen laufen nur mit deinem eigenen Schlüssel und nach deiner Zustimmung. Der Schlüssel liegt verschlüsselt auf dem Gerät, gesichert durch den Android Keystore.
+- **Scanner (Google ML Kit):** Barcode, Text und Sprache werden auf dem Gerät erkannt. Kamerabilder und erkannter Text werden dabei nicht an Google gesendet. ML Kit übermittelt aber technische Daten an Google: Gerätemodell und Android-Version, Name und Version der App, eine Kennung der Installation, Leistungsdaten, Einstellungen der Erkennung und Fehlercodes. Google nutzt sie für Diagnose und Nutzungsanalyse. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt in einem zuverlässigen Scanner. Weitere Angaben: https://developers.google.com/ml-kit/android-data-disclosure
+- **Lese-Erinnerungen:** Sie werden auf dem Gerät geplant, ohne Datenübertragung.
+- **Google Play:** Die App wird über Google Play vertrieben. Je nach deinen Android-Einstellungen stellt Google Absturzberichte und Nutzungsstatistiken bereit. Es gilt die Datenschutzerklärung von Google.
+- **Löschen:** Einzelne Bücher oder alles löschst du in der App. Beim Deinstallieren werden die lokalen Daten entfernt. Eine vorhandene Sicherung löschst du in deinem Google-Konto.
+- **Berechtigungen:** Kamera und Benachrichtigungen kannst du jederzeit in den Android-Einstellungen widerrufen.
+
+## 8. Deine Rechte
 
 Nach der DSGVO hast du das Recht auf:
 - Auskunft (Art. 15)
@@ -123,19 +136,19 @@ Nach der DSGVO hast du das Recht auf:
 - Datenübertragbarkeit (Art. 20)
 - Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21)
 
-Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Da deine Daten nur auf deinen Geräten und in deiner eigenen iCloud liegen, kannst du die meisten dieser Rechte direkt in der App ausüben. Für alles andere genügt eine E-Mail.
+Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Da deine Bibliothek nur auf deinen Geräten und in deiner eigenen iCloud oder deinem Google-Backup liegt, kannst du die meisten dieser Rechte direkt in der App ausüben. Für alles andere genügt eine E-Mail.
 
 Du kannst dich außerdem bei einer **Datenschutz-Aufsichtsbehörde** beschweren (Art. 77 DSGVO), etwa bei der Behörde deines Wohnorts.
 
-## 8. Keine automatisierten Entscheidungen
+## 9. Keine automatisierten Entscheidungen
 
 Buchempfehlungen sind unverbindliche Vorschläge. Eine automatisierte Entscheidung im Sinne von Art. 22 DSGVO findet nicht statt.
 
-## 9. Änderungen
+## 10. Änderungen
 
 Ändern sich Funktionen oder Datenflüsse der App, wird diese Erklärung angepasst. Die aktuelle Version ist in der App unter *Einstellungen → Über BuchWelt → Datenschutzerklärung* verlinkt.
 
-## 10. Kontakt
+## 11. Kontakt
 
 pilzkoma@gmail.com
 

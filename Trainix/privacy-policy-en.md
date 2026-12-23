@@ -1,6 +1,6 @@
 # Privacy Policy — Trainix
 
-**Last updated:** December 15, 2026
+**Last updated:** December 22, 2026
 
 Trainix is a workout log for iPhone and Apple Watch: exercises, sets, reps and weights, cardio, body weight and body measurements. The German version is the binding one.
 
@@ -15,9 +15,10 @@ Email: pilzkoma@gmail.com
 
 ## 2. Where your data is stored
 
-- **On your devices and in your private iCloud:** exercises, workout entries, plans, cardio sessions, body weight and body measurements. Sync between iPhone and Apple Watch runs through the private CloudKit database of your Apple Account. The developer has no access to it. Apple processes this data as the iCloud provider under Apple's privacy policy.
+- **On your devices and in your private iCloud:** exercises, workout entries, plans, cardio sessions, body weight entered in Trainix and body measurements. Sync between iPhone and Apple Watch runs through the private CloudKit database of your Apple Account. The developer has no access to it. Apple processes this data as the iCloud provider under Apple's privacy policy.
 - **On your iPhone only:** progress photos. They are not synced to iCloud and are only included in your iPhone's device backup. You pick photos yourself in the iOS photo picker; Trainix has no access to the rest of your library.
-- **Settings** (e.g. rest timer, weekly goal) stay on each device.
+- **Settings** (e.g. rest timer) stay on each device. Your weekly goal is synced to the Apple Watch through your private iCloud.
+- **Directly between Apple Watch and iPhone:** start and end of a workout started on the watch, so the iPhone doesn't save it twice.
 
 ## 3. Apple Health (optional)
 
@@ -25,11 +26,11 @@ Only if you turn on Health sync in the app:
 
 | Access | Used for |
 |---|---|
-| Read and write body weight | Importing your weight history from Health and saving new entries there |
+| Read and write body weight | Showing your weight history from Health and saving new Trainix entries there |
 | Read and write workouts | Saving strength and cardio sessions as workouts; checking whether a session is already saved so it isn't duplicated |
 | Heart rate and active energy (Apple Watch) | Display during a workout started on the watch |
 
-Health data never leaves your device through Trainix and is not used for advertising, marketing or any other purpose. You can revoke access at any time in the Health app.
+Trainix reads weights from Health when needed and displays them. They are not stored in the synced database and not sent to iCloud. The latest weight is also kept on the device for the widget. Weight you enter in Trainix yourself is a Trainix entry and syncs as described in section 2. Health data is not used for advertising, marketing or any other purpose. You can revoke access at any time in the Health app.
 
 ## 4. Siri, Shortcuts and controls
 
@@ -39,7 +40,7 @@ When you use Trainix through Siri, the Shortcuts app or Control Center (e.g. "lo
 
 Processing on your devices serves the feature you use (Art. 6(1)(b) GDPR). The app processes health data only with your explicit consent through the Health permission (Art. 9(2)(a) GDPR).
 
-Data is kept until you delete it. You can delete entries one by one in the app and export workouts and body weight as CSV (Settings → Backup). You manage iCloud data in the iPhone settings under *[your name] → iCloud*. Deleting the app removes its local data.
+Data is kept until you delete it. You can delete entries one by one in the app. Under Settings → Backup you can save a full backup (without photos and Health data) and export workouts and body weight as tables. The weight table also contains weights shown from Health; you decide where these files go. You manage iCloud data in the iPhone settings under *[your name] → iCloud*. Deleting the app removes its local data.
 
 ## 6. Your rights
 

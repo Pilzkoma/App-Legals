@@ -1,6 +1,6 @@
 # Privacy Policy — NotchFox
 
-**Last updated:** December 3, 2026
+**Last updated:** December 23, 2026
 
 NotchFox is a free Mac app that turns your MacBook's notch into a shelf with a file converter. It is based on the open-source project Boring Notch. The German version is the binding one.
 
@@ -34,7 +34,7 @@ These requests transmit your **IP address** to the respective provider for techn
 
 - **Album artwork:** While music plays, the app loads the cover from the address the music app provides, e.g. from Spotify or YouTube.
 - **Lyrics (only if you turn them on in Settings):** The current song's title and artist are sent to LRCLIB (lrclib.net).
-- **Visualizer:** The default animation is loaded from LottieFiles (lottiefiles.com).
+- **Custom animations (only if you add some in Settings):** The app loads them from the address you enter there.
 - **YouTube Music:** The connection to the YouTube Music desktop app stays on your Mac (localhost).
 - **Updates (once enabled):** The app checks GitHub (github.com) for a new version. Updates you install are downloaded from GitHub as well.
 

@@ -1,8 +1,8 @@
 # Privacy Policy – BuchWelt
 
-**Last updated:** 1 December 2026
+**Last updated:** 23 December 2026
 
-This policy explains which data the **BuchWelt** app ("the app") processes, where it is stored and what your rights are. The German version is authoritative.
+This policy explains which data the **BuchWelt** app ("the app") processes, where it is stored and what your rights are. It covers iPhone and Android. Sections 1 to 6 describe the iPhone app; section 7 explains what is different on Android. The German version is authoritative.
 
 ## Controller
 
@@ -13,14 +13,14 @@ Email: pilzkoma@gmail.com
 
 - No account, no login, no BuchWelt server.
 - Your library is stored on your iPhone and in your private iCloud. The developer has no access to it.
-- No tracking, no ads, no analytics, no third-party SDKs.
+- No tracking, no ads, no analytics tools. The iPhone app contains no third-party SDKs; the Android app uses Google ML Kit for scanning (see section 7).
 - To find books, the app queries public book databases (Google Books, lobid.org, Open Library).
 - By default, AI features run with Apple Intelligence on your device. Data only goes to an AI provider if you add your own API key and agree.
 
 ## 2. Data the app processes
 
 - **Library:** title, author, ISBN, cover link, description, page count, reading status, current page, rating, genres, language, dates added and finished
-- **Wishlist:** title, author, ISBN, cover link, description, language
+- **Wishlist:** title, author, ISBN, cover link, description, page count, language
 - **Settings:** reminder interval, preferred book language, selected AI provider
 - **Your own AI key (optional):** stored only in this iPhone's Keychain. It is not synced via iCloud and never sent to the developer.
 - **Camera:** the scanner analyses the live image on the device to read barcodes and ISBNs. No photos are stored. A cover photo is only taken when you press the shutter.
@@ -36,11 +36,11 @@ The app does **not** process location, contacts, health data or advertising iden
 ## 4. Network requests and recipients
 
 ### 4.1 Book databases
-When you scan or type an ISBN, photograph a cover, open "Entdecken" (Discover) or when the app fills in missing genres, it queries:
+When you scan or type an ISBN, photograph a cover, open "Entdecken" (Discover), request AI recommendations for new books, load a book description without AI or when the app fills in missing genres, it queries:
 
 | Service | Provider | Data sent |
 |---|---|---|
-| Google Books API | Google LLC, USA | ISBN or search term (title, author, genre), language filter |
+| Google Books API | Google LLC, USA | ISBN or search term (title, author, genre, text recognised on the cover), language filter |
 | lobid.org | hbz (North Rhine-Westphalian Library Service Centre), Cologne, Germany | ISBN |
 | Open Library | Internet Archive, USA | ISBN |
 
@@ -60,7 +60,7 @@ Summaries, recommendations, the book chat and cover recognition use Apple Intell
 ### 4.3 Your own AI key (optional)
 In Settings you can add your own API key for an AI provider. The app asks for your consent before saving it. After that, AI features send data **directly from your iPhone** to the provider you chose:
 
-- **Recommendations:** titles, authors, ratings and short descriptions of books you have read, your top genres, chosen themes and your book languages
+- **Recommendations:** titles, authors, ratings and short descriptions of books you have read, your top genres, chosen themes, a book you name for comparison, and your book languages. With "Aus meinem Regal" (From my shelf) also titles, authors and short descriptions of up to twelve unread books in your library
 - **Summary:** the book's title, author and blurb
 - **Book chat:** title, author and blurb, your messages and the conversation history
 - **Cover recognition:** the cover photo, downscaled and without location metadata. It is only sent to providers with image support, and the app asks once before the first upload. Otherwise the text recognised on the cover is sent.
@@ -96,7 +96,20 @@ The app makes no other network connections and shares no personal data with thir
 - **iCloud data:** can also be deleted in iOS Settings under *[Your name] → iCloud → Manage Storage*.
 - Deleting the app removes all local data.
 
-## 7. Your rights
+## 7. Differences in the Android app
+
+The controller, book databases (4.1), AI providers with your own key (4.3) and camera use are the same. The following is different:
+
+- **Storage:** your library and wishlist are stored only in the app's local database on your device. iCloud is not used and nothing syncs between devices.
+- **Google backup:** if backup is switched on in your Android settings, Android backs up the app data to your Google account and restores it when you change devices. The developer has no access to it. AI keys are excluded. Google's privacy policy applies.
+- **AI:** there is no on-device AI. AI features only run with your own key and after you agree. The key is stored encrypted on the device, protected by the Android Keystore.
+- **Scanner (Google ML Kit):** barcodes, text and language are recognised on the device. Camera images and recognised text are not sent to Google in the process. ML Kit does send technical data to Google: device model and Android version, app name and version, an identifier for the installation, performance data, recognition settings and error codes. Google uses it for diagnostics and usage analytics. Legal basis: Art. 6(1)(f) GDPR, our legitimate interest in a reliable scanner. Details: https://developers.google.com/ml-kit/android-data-disclosure
+- **Reading reminders:** scheduled on the device, no data is transmitted.
+- **Google Play:** the app is distributed through Google Play. Depending on your Android settings, Google provides crash reports and usage statistics. Google's privacy policy applies.
+- **Deletion:** delete single books or everything in the app. Uninstalling removes the local data. An existing backup can be deleted in your Google account.
+- **Permissions:** you can revoke camera and notifications at any time in the Android settings.
+
+## 8. Your rights
 
 Under the GDPR you have the right to:
 - access (Art. 15)
@@ -108,6 +121,6 @@ Under the GDPR you have the right to:
 
 You may withdraw consent at any time, with effect for the future (Art. 7(3)). You may also lodge a complaint with a data protection supervisory authority (Art. 77).
 
-## 8. Contact
+## 9. Contact
 
 pilzkoma@gmail.com

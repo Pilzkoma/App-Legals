@@ -23,16 +23,16 @@ Wenn du das Wiederholungsziel einer Übung zweimal hintereinander mit demselben 
 Das geschätzte Gewicht für eine einzige Wiederholung. Trainix vergleicht Bestwerte damit. So lassen sich 10 × 40 kg und 6 × 45 kg vergleichen.
 
 **Das Training erscheint doppelt in Apple Health.**
-Startest du das Training auf der Watch, speichert „Training beenden“ am iPhone kein zweites Workout. Dafür braucht Trainix in Health die Berechtigung, Workouts zu lesen (Health-App → Profilbild oben rechts → Apps → Trainix).
+Startest du das Training auf der Watch, speichert „Training beenden“ am iPhone kein zweites Workout. Falls das iPhone die Watch gerade nicht erreicht, braucht Trainix dafür in Health die Berechtigung, Workouts zu lesen (Health-App → Profilbild oben rechts → Apps → Trainix).
 
 **Werden meine Fortschrittsfotos gesichert?**
 Fotos bleiben nur auf deinem iPhone und sind in dessen Gerätesicherung enthalten. Sie werden bewusst nicht mit iCloud synchronisiert.
 
 **Wie sichere ich meine Daten?**
-Alles außer den Fotos liegt in deinem iCloud. Zusätzlich kannst du Trainings und Körpergewicht unter Einstellungen → Backup als CSV exportieren.
+Alles, was du in Trainix einträgst, liegt außer den Fotos in deinem iCloud. Zusätzlich speicherst du unter Einstellungen → Backup eine Datei mit allen Einträgen, Plänen und Übungen. Über „Backup oder Tabelle importieren“ liest du sie wieder ein.
 
 **Wie lösche ich ein Training oder alle Daten?**
-Im Kalender wählst du den Tag und tippst auf „Training löschen“. Einen einzelnen Eintrag löschst du, indem du ihn gedrückt hältst. Alles auf einmal löschst du unter Einstellungen → „Alle Daten löschen“. Das gilt auf allen Geräten mit deinem iCloud. Workouts und Gewicht in Apple Health bleiben erhalten, die löschst du in der Health-App.
+Im Kalender wählst du den Tag und tippst auf „Training löschen“. Einen einzelnen Eintrag löschst du, indem du ihn gedrückt hältst. Alles auf einmal löschst du unter Einstellungen → „Alle Daten löschen“. Das gilt auf allen Geräten mit deinem iCloud, nur Fotos löschst du auf jedem iPhone einzeln. Workouts und Gewicht in Apple Health bleiben erhalten, die löschst du in der Health-App.
 
 ## Datenschutz
 

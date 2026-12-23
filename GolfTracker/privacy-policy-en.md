@@ -1,6 +1,6 @@
 # Privacy Policy — AllUnderPar
 
-**Last updated:** October 24, 2026
+**Last updated:** December 23, 2026
 
 This privacy policy explains which data the app **AllUnderPar – Golf Scorecard** ("the app") processes, where it is stored, and what rights you have.
 
@@ -26,7 +26,7 @@ The app uses **no tracking**, **no advertising or analytics IDs** and **no third
 All data lives in the app's local database on your iPhone. It only leaves your device through the features below.
 
 ### 2.2 Paired Apple Watch
-If you use the Watch app, your iPhone sends the live round (player names, emoji avatars, strokes, points and, in Pro Mode, putts, fairway and GIR) to your watch, and the watch sends strokes entered there back. This runs exclusively over Apple's WatchConnectivity between your own devices, without any server.
+If you use the Watch app, your iPhone sends the live round (player names, emoji avatars, strokes, points and, in Pro Mode, putts, fairway and GIR) to your watch, and the watch sends strokes entered there back. For solo rounds without the iPhone, the watch also receives your player's name and emoji avatar and your courses. When you finish a solo round there, the watch sends it (course, strokes, start and end time) to your iPhone. This runs exclusively over Apple's WatchConnectivity between your own devices, without any server.
 
 ### 2.3 Your private iCloud (CloudKit)
 If you are signed in to iCloud, every finished round (including player names, handicaps and scores) is backed up to your **personal, private iCloud database** and restored on your other devices. Only you can access it; Apple provides the infrastructure, the developer has no access.

@@ -1,6 +1,6 @@
 # Datenschutzerklärung — Rhabbits
 
-**Stand:** 1. Dezember 2026
+**Stand:** 23. Dezember 2026
 
 Diese Datenschutzerklärung beschreibt, welche Daten die App **Rhabbits** (im Folgenden „die App“) verarbeitet, wer sie sehen kann, wo sie gespeichert werden und welche Rechte du hast.
 
@@ -14,7 +14,7 @@ E-Mail: pilzkoma@gmail.com
 - Deine Habits, Check-ins und Freundschaften werden bei **Google Firebase** gespeichert, in einem Rechenzentrum in **Berlin** (Region europe-west10).
 - Die App nutzt **kein Tracking**, **keine Werbung**, **keine Analyse-Tools** und **keine Push-Benachrichtigungen über Server**. Erinnerungen plant dein iPhone lokal.
 - Dein **Anzeigename**, dein **Freundescode**, deine **beste aktuelle Streak** und deine **Abzeichen** sind für andere Nutzer sichtbar. Alles Weitere sehen nur Freunde oder Mitglieder gemeinsamer Challenges, wie unten beschrieben.
-- Du kannst deine Daten in der App **exportieren** und dein Konto samt aller Daten **löschen**.
+- Du kannst deine Daten in der App **exportieren** oder **zurücksetzen** und dein Konto samt aller Daten **löschen**.
 - Die App ist für Personen **ab 16 Jahren**.
 
 ## 2. Welche Daten verarbeitet die App?
@@ -84,7 +84,8 @@ Darüber hinaus geben wir keine personenbezogenen Daten weiter und verkaufen kei
 
 ## 6. Speicherdauer und Löschung
 
-- **Konto und alle Kontodaten** bleiben gespeichert, bis du dein Konto löschst: *Profil → Konto löschen*. Dabei werden dein Profil, alle Habits, Check-ins, Feed-Einträge, Freundschaften, Einladungen, selbst erstellte Challenges samt Leaderboards und deine Mitgliedschaften in anderen Challenges gelöscht, danach dein Firebase-Konto. Apple wird gebeten, die Verknüpfung mit „Mit Apple anmelden“ aufzuheben.
+- **Konto und alle Kontodaten** bleiben gespeichert, bis du dein Konto löschst: *Profil → Account löschen*. Dabei werden dein Profil, alle Habits, Check-ins, Feed-Einträge, Freundschaften, Einladungen, selbst erstellte Challenges samt Leaderboards und deine Mitgliedschaften in anderen Challenges gelöscht, danach dein Firebase-Konto. Apple wird gebeten, die Verknüpfung mit „Mit Apple anmelden“ aufzuheben.
+- **Zurücksetzen ohne Kontolöschung:** *Profil → Meine Daten zurücksetzen* löscht alle Habits, Check-ins, deine Feed-Einträge, von dir gesendete Einladungen, selbst erstellte Challenges samt Leaderboards und deine Mitgliedschaften in anderen Challenges. Deine beste aktuelle Streak und deine Abzeichen werden auf null gesetzt. Konto, Anzeigename, Freundschaften und Zustimmung bleiben bestehen.
 - **Ein einzelnes Habit** wird beim Löschen samt allen Check-ins und den Feed-Einträgen dazu gelöscht. Dasselbe gilt für dein Exemplar eines geteilten Habits, wenn du die Challenge verlässt oder sie als Ersteller schließt.
 - **Feed-Einträge** sind nach **30 Tagen** für niemanden außer dir mehr sichtbar und werden beim nächsten Öffnen der App automatisch gelöscht.
 - **Blockierungen**, die eine andere Person gegen dich gesetzt hat, bleiben auch nach deiner Kontolöschung bestehen, damit der Schutz für diese Person wirkt.
@@ -103,7 +104,7 @@ Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art
 Vieles davon geht direkt in der App:
 - **Auskunft und Übertragbarkeit:** *Profil → Meine Daten exportieren* erzeugt eine JSON-Datei mit allen gespeicherten Daten zu deinem Konto.
 - **Berichtigung:** Habits bearbeiten, Tier ändern.
-- **Löschung:** Habits löschen oder *Profil → Konto löschen*.
+- **Löschung:** Habits löschen, *Profil → Meine Daten zurücksetzen* oder *Profil → Account löschen*.
 
 Für alles Weitere, etwa eine Änderung deines Anzeigenamens oder eine Kopie deiner Meldungen, genügt eine E-Mail an pilzkoma@gmail.com.
 

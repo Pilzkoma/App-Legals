@@ -25,8 +25,11 @@ Erstelle ein Habit und aktiviere „Mit Freunden teilen“. Danach kannst du Fre
 **Wie bekomme ich meine Daten?**
 *Profil → Meine Daten exportieren* erstellt eine JSON-Datei mit allen Daten zu deinem Konto.
 
+**Wie fange ich neu an, ohne mein Konto zu löschen?**
+*Profil → Meine Daten zurücksetzen* löscht alle Habits, Check-ins, Streaks, Abzeichen und Feed-Einträge und nimmt dich aus allen Challenges. Challenges, die du erstellt hast, werden für alle geschlossen. Konto, Name und Freunde bleiben. Das lässt sich nicht rückgängig machen.
+
 **Wie lösche ich mein Konto?**
-*Profil → Konto löschen*. Dein Konto und alle Daten werden sofort und endgültig gelöscht. Zum Schluss bestätigst du noch einmal mit Apple.
+*Profil → Account löschen*. Dein Konto und alle Daten werden sofort und endgültig gelöscht. Zum Schluss bestätigst du noch einmal mit Apple.
 
 **Ich habe keine Erinnerung bekommen.**
 Prüfe in den iPhone-Einstellungen unter *Mitteilungen → Rhabbits*, ob Mitteilungen erlaubt sind, und in der App unter *Einstellungen*, ob „Tägliche Reminder“ eingeschaltet ist.
@@ -43,6 +46,6 @@ Questions, bugs or feature requests? Email **pilzkoma@gmail.com** and include yo
 
 **Report or block someone:** long-press the person anywhere in the app and choose "Report…" or "Block". Report a challenge from its menu (•••).
 
-**Your data:** *Profile → Export my data* creates a JSON file with all data for your account. *Profile → Delete Account* deletes your account and all data permanently.
+**Your data:** *Profile → Export my data* creates a JSON file with all data for your account. *Profile → Reset my data* erases habits, check-ins, streaks and challenges but keeps your account and friends. *Profile → Delete Account* deletes your account and all data permanently.
 
 [Privacy Policy](privacy-policy-en.md) · [Terms of Use](terms-en.md)

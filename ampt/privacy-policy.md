@@ -1,6 +1,6 @@
 # Datenschutzerklärung — ampt
 
-**Stand:** 22. Dezember 2026
+**Stand:** 23. Dezember 2026
 
 ampt verbindet Trainerinnen und Trainer mit ihren Kundinnen und Kunden: Der Trainer stellt Workouts zusammen und weist sie zu, du absolvierst sie mit einem geführten Timer, trägst Gewicht und Ernährung ein und misst dich in Gruppen und Ranglisten. Diese Erklärung beschreibt, welche Daten die App für iPhone und Android (im Folgenden „die App“) verarbeitet, wer sie sehen kann, wo sie gespeichert werden und welche Rechte du hast.
 
@@ -13,9 +13,9 @@ E-Mail: pilzkoma@gmail.com
 - Du meldest dich mit **Apple** oder **Google** an.
 - Deine Daten werden bei **Google Firebase** gespeichert, in einem Rechenzentrum in **Frankfurt am Main** (Region europe-west3).
 - **Gewicht und Ernährung sind Gesundheitsdaten.** Die App speichert sie nur mit deiner ausdrücklichen Einwilligung. Dein Trainer sieht sie nur, wenn du das zusätzlich erlaubst. Beides kannst du jederzeit widerrufen.
-- Dein **Trainer** sieht die Workouts, die er dir zuweist, und deine Ergebnisse dazu, deine Ergebnisse in freien Tests und deinen Anzeigenamen.
+- Dein **Trainer** sieht die Workouts, die er dir zuweist, und deine Ergebnisse dazu und deinen Anzeigenamen. Messwerte, die in Ranglisten oder Challenges zählen, sind für ihn auch dann zugänglich, wenn sie aus freien Tests stammen.
 - An **globalen Ranglisten** nimmst du nur teil, wenn du zustimmst. Dann sind dein Anzeigename und deine Bestwerte für alle Nutzer sichtbar.
-- Die App nutzt **kein Tracking**, **keine Werbung**, **keine Analyse-Tools** und **keine Push-Benachrichtigungen**.
+- Die App nutzt **kein Tracking**, **keine Werbung**, **keine eigenen Analyse-Tools** und **keine Push-Benachrichtigungen**.
 - Du kannst deine Daten in der App **exportieren** und dein Konto samt aller Daten **löschen**.
 - Die App ist für Personen **ab 16 Jahren**.
 
@@ -47,12 +47,16 @@ E-Mail: pilzkoma@gmail.com
 
 ### 2.6 Nur auf deinem Gerät
 - ein Zwischenspeicher deiner Daten, damit die App ohne Verbindung funktioniert und gespeicherte Workouts nachgereicht werden können
-- als Trainer: dein Einladungscode für dieses Gerät
+- deine Anmeldung, damit du angemeldet bleibst (auf dem iPhone im Schlüsselbund)
+- ein laufendes Workout, damit du es nach einem Abbruch fortsetzen kannst
+- als Trainer: eine Kopie deines Einladungscodes
 
 Diese Speicherung auf deinem Endgerät ist für die von dir genutzten Funktionen unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
 
 ### 2.7 Technische Daten
 Bei jeder Verbindung zu Firebase werden technisch bedingt deine **IP-Adresse** und Geräte- bzw. SDK-Informationen an Google übermittelt.
+
+Meldest du dich auf dem iPhone mit Google an, läuft das über die Anmelde-Bibliothek von Google. Google gibt für sie an, dass sie neben Name, E-Mail-Adresse und Nutzerkennung auch Telefonnummer, Gerätekennung, ungefähren Standort sowie Nutzungs- und weitere Daten erfassen kann, einen Teil davon auch für eigene Auswertungen. Die App erhält davon nur die in Abschnitt 2.1 genannten Angaben.
 
 ## 3. Wer kann deine Daten sehen?
 
@@ -61,16 +65,17 @@ Bei jeder Verbindung zu Firebase werden technisch bedingt deine **IP-Adresse** u
 | Profil (Anzeigename, ob du Trainer bist, deine Einwilligungen) | du und die Personen, mit denen du als Trainer oder Kunde verbunden bist |
 | Zuweisungen | du und der Trainer, der sie dir zugewiesen hat |
 | Ergebnisse zu zugewiesenen Workouts, inklusive Gefühl und Notiz | du und dieser Trainer |
-| Ergebnisse freier Tests | nur du |
+| Ergebnisse freier Tests, inklusive Gefühl und Notiz | nur du; Messwerte daraus, die in Ranglisten oder Challenges zählen, siehe nächste Zeile |
 | Versuche (gemessene Werte) | du und die Trainer, mit denen du verbunden bist |
 | Gewicht, Ernährung, Ziele | nur du; dein verbundener Trainer nur, solange du die Freigabe erteilt hast |
 | Gruppe (Name, Mitglieder), Challenges und deren Rangliste | Mitglieder der Gruppe und ihr Trainer |
 | globale Ranglisten (Anzeigename, Bestwert) | alle angemeldeten Nutzer, nur wenn du teilnimmst |
-| Workouts und Übungen eines Trainers | nur der Trainer; seine Kunden sehen die Kopie in ihren Zuweisungen |
+| Workouts eines Trainers | nur der Trainer; seine Kunden sehen die Kopie in ihren Zuweisungen |
+| Übungen eines Trainers | der Trainer; für seine verbundenen Kunden zugänglich |
 
 Ein Trainer kann dir **Ziele** für Gewicht und Ernährung setzen, sobald du dem Speichern dieser Werte zugestimmt hast. Lesen kann er sie und deine Tageswerte nur mit deiner Freigabe.
 
-Löst du die Verbindung zu deinem Trainer, sieht er keine neuen Daten mehr von dir. Ergebnisse zu Workouts, die er dir zugewiesen hat, bleiben für ihn sichtbar, bis du dein Konto löschst.
+Löst du die Verbindung zu deinem Trainer, trägt dich die App auch aus seinen Gruppen aus, und er sieht keine neuen Daten mehr von dir. Eine Ausnahme: Schließt du danach noch ein Workout ab, das er dir vorher zugewiesen hat, sieht er dieses Ergebnis. Ergebnisse zu Workouts, die er dir zugewiesen hat, bleiben für ihn sichtbar, bis du dein Konto löschst.
 
 ## 4. Dein Trainer
 
@@ -106,8 +111,8 @@ Jede Einwilligung kannst du jederzeit mit Wirkung für die Zukunft über die Sch
 ## 7. Speicherdauer und Löschung
 
 - **Konto und alle Kontodaten** bleiben gespeichert, bis du dein Konto löschst: *Profil → Konto löschen*. Dabei werden dein Profil, deine Tageswerte und Ziele, Ergebnisse, Versuche, Zuweisungen, Ranglisten-Einträge und Trainer-Verbindungen gelöscht, du wirst aus Gruppen ausgetragen, danach wird dein Firebase-Konto gelöscht. Bei Anmeldung mit Apple bittet die App Apple auf dem iPhone, die Verknüpfung mit „Mit Apple anmelden“ aufzuheben; bei Anmeldung mit Google entzieht sie sich den Zugriff auf dein Google-Konto.
-- **Als Trainer** löschst du dabei zusätzlich deine Übungen, Workouts, Gruppen, Challenges und die Zuweisungen an deine Kunden. Die Ergebnisse deiner Kunden bleiben bei ihnen.
-- **Lokale Daten** werden beim Löschen der App entfernt.
+- **Als Trainer** löschst du dabei zusätzlich deine Übungen, Workouts, Gruppen, Challenges und die Zuweisungen an deine Kunden. Die Ergebnisse deiner Kunden bleiben bei ihnen. Beim verbrauchten Trainer-Freischaltcode bleibt deine pseudonyme Nutzerkennung vermerkt, damit niemand den Code ein zweites Mal einlöst; ohne dein Konto lässt sie sich in der App keiner Person mehr zuordnen.
+- **Lokale Daten** werden beim Löschen der App entfernt. Abmelden allein leert den Zwischenspeicher nicht. Auf dem iPhone kann die Anmeldung im Schlüsselbund erhalten bleiben, auch wenn du die App löschst. Melde dich deshalb vorher ab.
 - **E-Mail-Anfragen** werden nach Abschluss der Bearbeitung gelöscht.
 
 ### Konto löschen ohne die App
@@ -115,10 +120,10 @@ Jede Einwilligung kannst du jederzeit mit Wirkung für die Zukunft über die Sch
 Kannst oder willst du die App nicht mehr öffnen, löschen wir dein ampt-Konto auf Anfrage:
 
 1. Schreib eine E-Mail an **pilzkoma@gmail.com** mit dem Betreff **„ampt – Konto löschen“**.
-2. Gib an, mit welchem Dienst du dich anmeldest (Apple oder Google) und mit welcher E-Mail-Adresse. Hast du bei Apple „E-Mail-Adresse verbergen“ gewählt, nenne die Adresse, die in ampt in deinem Profil steht, oder deinen Anzeigenamen in ampt.
+2. Gib an, mit welchem Dienst du dich anmeldest (Apple oder Google) und mit welcher E-Mail-Adresse. Hast du bei Apple „E-Mail-Adresse verbergen“ gewählt, nenne deinen Anzeigenamen in ampt. Hast du deine Daten schon einmal exportiert, hilft uns auch die Nutzerkennung (`userId`) aus der Datei.
 3. Wir prüfen, dass die Anfrage zu dem Konto gehört, und löschen es innerhalb von **30 Tagen**. Du bekommst eine Bestätigung per E-Mail.
 
-Gelöscht werden dieselben Daten wie beim Löschen in der App (siehe oben); es bleibt nichts zurück, auch keine Kopie für andere Zwecke. Nur die E-Mail-Korrespondenz zu deiner Anfrage wird nach Abschluss gelöscht. Einzelne Daten kannst du auch ohne Löschung des Kontos entfernen lassen, etwa nur Gewicht und Ernährung: dann schreib das in die E-Mail.
+Gelöscht werden dieselben Daten wie beim Löschen in der App (siehe oben); wir behalten keine Kopie für andere Zwecke. Nur bei Trainern bleibt die Nutzerkennung am verbrauchten Freischaltcode vermerkt. Nur die E-Mail-Korrespondenz zu deiner Anfrage wird nach Abschluss gelöscht. Einzelne Daten kannst du auch ohne Löschung des Kontos entfernen lassen, etwa nur Gewicht und Ernährung: dann schreib das in die E-Mail.
 
 ## 8. Mindestalter
 
@@ -129,7 +134,7 @@ Die App richtet sich an Personen ab 16 Jahren. Mit der Anmeldung bestätigst du 
 Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO) sowie auf Widerruf erteilter Einwilligungen (Art. 7 Abs. 3 DSGVO).
 
 Vieles davon geht direkt in der App:
-- **Auskunft und Übertragbarkeit:** *Profil → Daten exportieren* erzeugt eine JSON-Datei mit allen gespeicherten Daten zu deinem Konto.
+- **Auskunft und Übertragbarkeit:** *Profil → Daten exportieren* erzeugt eine JSON-Datei mit deinen in Cloud Firestore gespeicherten Daten. Die Angaben, die Google bei der Anmeldung übermittelt (Abschnitt 2.1), stehen nicht darin; du bekommst sie auf Anfrage per E-Mail.
 - **Berichtigung:** Anzeigename und Tageswerte im Profil bzw. unter *Körper* ändern.
 - **Widerruf:** die Schalter im Profil.
 - **Löschung:** *Profil → Konto löschen*.
