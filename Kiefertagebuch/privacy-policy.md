@@ -6,7 +6,7 @@ CMDiary ist ein Tagebuch für Kieferschmerzen. Du trägst ein, wie stark es link
 
 ## Verantwortlich
 Lasse Westphal
-E-Mail: KONTAKT-ADRESSE
+E-Mail: pilzkoma@gmail.com
 
 ## 1. Kurz gesagt
 

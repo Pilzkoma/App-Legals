@@ -6,7 +6,7 @@ SchwungWerk analyses videos of golf swings on your iPhone. The app detects your 
 
 ## Controller
 Lasse Westphal
-Email: KONTAKT-ADRESSE
+Email: pilzkoma@gmail.com
 
 ## 1. In short
 

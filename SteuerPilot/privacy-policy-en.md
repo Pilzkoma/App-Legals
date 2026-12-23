@@ -6,7 +6,7 @@ SteuerPilot for iPhone shows your finances: net worth, transactions, portfolio a
 
 ## Controller
 Lasse Westphal
-Email: KONTAKT-ADRESSE
+Email: pilzkoma@gmail.com
 
 ## 1. In short
 

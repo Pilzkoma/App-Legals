@@ -2,7 +2,7 @@
 
 Fragen, Fehler oder Wünsche zur App? Schreib mir einfach eine E-Mail:
 
-**E-Mail:** KONTAKT-ADRESSE
+**E-Mail:** pilzkoma@gmail.com
 
 Bitte gib nach Möglichkeit an:
 - dein iPhone-Modell und die iOS-Version
@@ -54,7 +54,7 @@ In der Web-App unter „Einstellungen“ oder per E-Mail. Schreib von der E-Mail
 
 # SteuerPilot – Support (English)
 
-Questions, bugs or feature requests? Email me at **KONTAKT-ADRESSE** and include your iPhone model, iOS version, app version and steps to reproduce the issue. Please do **not** send tax documents, bank statements or passwords. The app is in German.
+Questions, bugs or feature requests? Email me at **pilzkoma@gmail.com** and include your iPhone model, iOS version, app version and steps to reproduce the issue. Please do **not** send tax documents, bank statements or passwords. The app is in German.
 
 - **Not tax advice:** the app shows an estimate based on your own entries. It is not a tax assessment and files nothing with the tax office.
 - **Account:** the iPhone app only lets you sign in. Accounts are created in the companion web app, which is currently not publicly accessible.

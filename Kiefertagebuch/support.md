@@ -2,7 +2,7 @@
 
 Fragen, Fehler oder Wünsche zur App? Schreib mir einfach eine E-Mail:
 
-**E-Mail:** KONTAKT-ADRESSE
+**E-Mail:** pilzkoma@gmail.com
 
 Bitte gib nach Möglichkeit an:
 - dein Handy-Modell und die iOS- oder Android-Version
@@ -49,7 +49,7 @@ Einen Eintrag tippst du an und wählst „Eintrag löschen“. Alles auf einmal 
 
 # CMDiary – Support (English)
 
-Questions, bugs or feature requests? Email me at **KONTAKT-ADRESSE** and include your phone model, iOS or Android version, app version and steps to reproduce the issue. Please do not send health data.
+Questions, bugs or feature requests? Email me at **pilzkoma@gmail.com** and include your phone model, iOS or Android version, app version and steps to reproduce the issue. Please do not send health data.
 
 CMDiary is a diary, not a medical device. It does not make diagnoses and does not replace a doctor.
 

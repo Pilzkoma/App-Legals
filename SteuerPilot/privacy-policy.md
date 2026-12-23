@@ -6,7 +6,7 @@ SteuerPilot für das iPhone zeigt dir deine Finanzen: Vermögen, Umsätze, Depot
 
 ## Verantwortlich
 Lasse Westphal
-E-Mail: KONTAKT-ADRESSE
+E-Mail: pilzkoma@gmail.com
 
 ## 1. Kurz gesagt
 

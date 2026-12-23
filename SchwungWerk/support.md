@@ -2,7 +2,7 @@
 
 Fragen, Fehler oder Wünsche zur App? Schreib mir einfach eine E-Mail:
 
-**E-Mail:** KONTAKT-ADRESSE
+**E-Mail:** pilzkoma@gmail.com
 
 Bitte gib nach Möglichkeit an:
 - dein iPhone-Modell und die iOS-Version
@@ -52,7 +52,7 @@ Wische in der Liste nach links und tippe auf „Löschen“. Das Original in Fot
 
 # SchwungWerk – Support (English)
 
-Questions, bugs or feature requests? Email me at **KONTAKT-ADRESSE** and include your iPhone model, iOS version, app version and steps to reproduce the issue.
+Questions, bugs or feature requests? Email me at **pilzkoma@gmail.com** and include your iPhone model, iOS version, app version and steps to reproduce the issue.
 
 - **Filming:** use slow motion, place the phone behind you in line with the target at hand height, and keep your whole body and the ball in view.
 - **Accuracy:** all values are estimates from a video.

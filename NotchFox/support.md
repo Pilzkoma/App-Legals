@@ -2,7 +2,7 @@
 
 Fragen, Fehler oder Wünsche zur App? Schreib mir einfach eine E-Mail:
 
-**E-Mail:** KONTAKT-ADRESSE
+**E-Mail:** pilzkoma@gmail.com
 
 Bitte gib nach Möglichkeit an:
 - dein Mac-Modell und die macOS-Version
@@ -56,7 +56,7 @@ NotchFox basiert auf [Boring Notch](https://github.com/TheBoredTeam/boring.notch
 
 # NotchFox – Support (English)
 
-Questions, bugs or feature requests? Email me at **KONTAKT-ADRESSE** and include your Mac model, macOS version, app version (NotchFox settings → About) and steps to reproduce the issue.
+Questions, bugs or feature requests? Email me at **pilzkoma@gmail.com** and include your Mac model, macOS version, app version (NotchFox settings → About) and steps to reproduce the issue.
 
 - **Requirements:** macOS 15.6 or later. Displays without a notch are supported too.
 - **Where are converted files saved?** Next to the originals, once you have granted access to a folder. Without access, the result stays on the shelf as a temporary file.

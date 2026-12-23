@@ -6,7 +6,7 @@ allunderpar – Putting hilft dir beim Putt-Training. Die App misst mit der Kame
 
 ## Verantwortlich
 Lasse Westphal
-E-Mail: KONTAKT-ADRESSE
+E-Mail: pilzkoma@gmail.com
 
 ## 1. Kurz gesagt
 

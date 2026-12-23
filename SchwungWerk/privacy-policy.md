@@ -6,7 +6,7 @@ SchwungWerk wertet Videos von Golfschwüngen auf dem iPhone aus. Die App erkennt
 
 ## Verantwortlich
 Lasse Westphal
-E-Mail: KONTAKT-ADRESSE
+E-Mail: pilzkoma@gmail.com
 
 ## 1. Kurz gesagt
 

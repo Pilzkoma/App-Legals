@@ -6,7 +6,7 @@ allunderpar – Putting helps you practise your putting. The app uses the camera
 
 ## Controller
 Lasse Westphal
-Email: KONTAKT-ADRESSE
+Email: pilzkoma@gmail.com
 
 ## 1. In short
 

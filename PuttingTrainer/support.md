@@ -2,7 +2,7 @@
 
 Fragen, Fehler oder Wünsche zur App? Schreib mir einfach eine E-Mail:
 
-**E-Mail:** KONTAKT-ADRESSE
+**E-Mail:** pilzkoma@gmail.com
 
 Bitte gib nach Möglichkeit an:
 - dein iPhone- oder iPad-Modell und die iOS-Version
@@ -46,7 +46,7 @@ Putts löschst du in der „Statistik“ durch Wischen nach links. AirPods-Messu
 
 # allunderpar – Putting – Support (English)
 
-Questions, bugs or feature requests? Email me at **KONTAKT-ADRESSE** and include your iPhone or iPad model, iOS version, AirPods model if relevant, app version and steps to reproduce the issue.
+Questions, bugs or feature requests? Email me at **pilzkoma@gmail.com** and include your iPhone or iPad model, iOS version, AirPods model if relevant, app version and steps to reproduce the issue.
 
 - **Putt not detected:** the phone must be level above the ball with the rear camera pointing straight down, and the ball must start on the crosshair.
 - **Head and stroke measurement:** you need AirPods with motion sensors, for example AirPods Pro.

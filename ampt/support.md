@@ -2,7 +2,7 @@
 
 Fragen, Fehler oder Wünsche zur App? Schreib mir einfach eine E-Mail:
 
-**E-Mail:** KONTAKT-ADRESSE
+**E-Mail:** pilzkoma@gmail.com
 
 Bitte gib nach Möglichkeit an:
 - dein Gerät und die Version von iOS oder Android
@@ -55,7 +55,7 @@ Nein. ampt ist ein Trainingstagebuch und ersetzt keine ärztliche Beratung. Hast
 
 # ampt – Support (English)
 
-Questions, bugs or feature requests? Email me at **KONTAKT-ADRESSE** and include your device, iOS or Android version, app version and steps to reproduce the issue. The app is in German.
+Questions, bugs or feature requests? Email me at **pilzkoma@gmail.com** and include your device, iOS or Android version, app version and steps to reproduce the issue. The app is in German.
 
 - **Connect to a trainer:** enter the six-character invite code under “Profil” → “Dein Coach”.
 - **Report a name in a leaderboard:** email me the name and the leaderboard. I review it and remove the entry if it is inappropriate.

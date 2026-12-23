@@ -6,7 +6,7 @@ CMDiary is a diary for jaw pain. You record how much it hurts on the left and ri
 
 ## Controller
 Lasse Westphal
-Email: KONTAKT-ADRESSE
+Email: pilzkoma@gmail.com
 
 ## 1. In short
 

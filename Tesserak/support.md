@@ -2,7 +2,7 @@
 
 Questions, bugs or feature requests? Just send me an email:
 
-**Email:** KONTAKT-ADRESSE
+**Email:** pilzkoma@gmail.com
 
 If possible, please include:
 - your iPhone or iPad model and iOS version
