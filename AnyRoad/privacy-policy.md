@@ -51,7 +51,7 @@ Datenschutzbestimmungen der Anbieter:
 
 ## 4. Links zu anderen Seiten
 
-Unter *Karte → Einstellungen → Quellen und Lizenzen* findest du Links zu OpenStreetMap, Sketchfab und Creative Commons. Sie öffnen sich im Browser, erst wenn du sie antippst. Dort gelten die Datenschutzbestimmungen der jeweiligen Seite.
+Unter *Karte → Einstellungen* findest du Links zu dieser Erklärung und zur Support-Seite (beide auf GitHub) sowie zu OpenStreetMap, Sketchfab und Creative Commons. Sie öffnen sich im Browser, erst wenn du sie antippst. Dort gelten die Datenschutzbestimmungen der jeweiligen Seite.
 
 ## 5. App Store und TestFlight
 

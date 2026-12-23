@@ -51,7 +51,7 @@ Privacy policies of the providers:
 
 ## 4. Links to other sites
 
-Under *Karte → Einstellungen → Quellen und Lizenzen* (map → settings → sources and licenses) you will find links to OpenStreetMap, Sketchfab and Creative Commons. They open in your browser only when you tap them. The privacy policy of the respective site applies there.
+Under *Karte → Einstellungen* (map → settings) you will find links to this policy and the support page (both on GitHub) as well as to OpenStreetMap, Sketchfab and Creative Commons. They open in your browser only when you tap them. The privacy policy of the respective site applies there.
 
 ## 5. App Store and TestFlight
 
