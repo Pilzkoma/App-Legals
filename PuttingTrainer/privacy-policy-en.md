@@ -55,7 +55,7 @@ Apple's privacy policy applies: https://www.apple.com/legal/privacy/en-ww/
 ## 6. Retention and deletion
 
 - **Putts:** swipe left in “Statistik” (statistics) and delete.
-- **AirPods measurements:** under “Kopf ruhig”, tap “Rohdaten (AirDrop)” (raw data), then swipe left and delete.
+- **AirPods measurements:** under “Kopf ruhig”, tap “Aufnahmen” (recordings), then swipe left and delete.
 - **Everything:** delete the app. In an existing backup, the data remains until the backup is overwritten or deleted.
 
 You can turn off access to the camera and motion data at any time in the iOS settings under *Privacy & Security*.

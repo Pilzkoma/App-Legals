@@ -50,6 +50,7 @@ E-Mail: pilzkoma@gmail.com
 - deine Anmeldung, damit du angemeldet bleibst (auf dem iPhone im Schlüsselbund)
 - ein laufendes Workout, damit du es nach einem Abbruch fortsetzen kannst
 - als Trainer: eine Kopie deines Einladungscodes
+- Personen, die du in Ranglisten blockiert hast (Nutzerkennung und Anzeigename); die Liste verlässt dein Gerät nicht
 
 Diese Speicherung auf deinem Endgerät ist für die von dir genutzten Funktionen unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
 

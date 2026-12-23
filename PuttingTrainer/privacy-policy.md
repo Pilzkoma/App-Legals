@@ -55,7 +55,7 @@ Es gilt jeweils die Datenschutzrichtlinie von Apple: https://www.apple.com/legal
 ## 6. Speicherdauer und Löschung
 
 - **Putts:** in der „Statistik“ nach links wischen und löschen.
-- **AirPods-Messungen:** unter „Kopf ruhig“ auf „Rohdaten (AirDrop)“ tippen, dann nach links wischen und löschen.
+- **AirPods-Messungen:** unter „Kopf ruhig“ auf „Aufnahmen“ tippen, dann nach links wischen und löschen.
 - **Alles:** App löschen. In einem vorhandenen Backup bleiben die Daten, bis es überschrieben oder gelöscht wird.
 
 Den Zugriff auf Kamera und Bewegung kannst du jederzeit in den iOS-Einstellungen unter *Datenschutz & Sicherheit* abschalten.

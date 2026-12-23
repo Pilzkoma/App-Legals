@@ -36,7 +36,7 @@ Sobald du zum Loch schaust, ist der Putt für die Messung vorbei. Dieses Aufblic
 Nein. Die App löscht jedes Video nach der Auswertung. Gespeichert werden nur Zeitpunkt, Richtung und Gradzahl, wenn du auf „Speichern“ tippst.
 
 **Wie lösche ich meine Daten?**
-Putts löschst du in der „Statistik“ durch Wischen nach links. AirPods-Messungen löschst du genauso unter „Kopf ruhig“ → „Rohdaten (AirDrop)“. Alles auf einmal löschst du, indem du die App löschst.
+Putts löschst du in der „Statistik“ durch Wischen nach links. AirPods-Messungen löschst du genauso unter „Kopf ruhig“ → „Aufnahmen“. Alles auf einmal löschst du, indem du die App löschst.
 
 ## Datenschutz
 

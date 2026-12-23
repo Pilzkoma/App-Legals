@@ -36,7 +36,7 @@ Dafür musst du im Profil „Bei globalen Ranglisten mitmachen“ einschalten. D
 Das Workout bleibt auf dem Gerät und wird gesendet, sobald du wieder online bist. Öffne die App dafür noch einmal mit Internet und lösche sie vorher nicht.
 
 **Jemand nutzt einen beleidigenden Namen in einer Rangliste.**
-Schreib mir den Namen, die Rangliste und am besten ein Bildschirmfoto. Ich prüfe das und entferne den Eintrag, wenn er unangemessen ist. In Gruppen-Challenges kann auch dein Trainer Einträge entfernen.
+Tippe in der Rangliste neben dem Eintrag auf die drei Punkte und dann auf „Melden“. Die App bereitet eine E-Mail an mich vor, die du nur noch abschickst. Mit „Blockieren“ siehst du die Person in keiner Rangliste mehr; im Profil unter „Blockiert“ kannst du das rückgängig machen. Ich prüfe das und entferne den Eintrag, wenn er unangemessen ist. In Gruppen-Challenges kann auch dein Trainer Einträge entfernen.
 
 **Wie bekomme ich meine Daten?**
 Unter Profil → „Daten exportieren“ erstellt die App eine JSON-Datei.
@@ -58,7 +58,7 @@ Nein. ampt ist ein Trainingstagebuch und ersetzt keine ärztliche Beratung. Hast
 Questions, bugs or feature requests? Email me at **pilzkoma@gmail.com** and include your device, iOS or Android version, app version and steps to reproduce the issue. The app is in German.
 
 - **Connect to a trainer:** enter the six-character invite code under “Profil” → “Dein Coach”.
-- **Report a name in a leaderboard:** email me the name and the leaderboard. I review it and remove the entry if it is inappropriate.
+- **Report a name in a leaderboard:** tap the three dots next to the entry, then “Melden” (report). “Blockieren” hides the person in all leaderboards; undo it in “Profil” under “Blockiert”. I review it and remove the entry if it is inappropriate.
 - **Delete your account:** “Profil” → “Konto löschen”. To do it without the app, see [“Deleting your account without the app”](privacy-policy-en.md#deleting-your-account-without-the-app).
 - **Not a medical product:** ampt is a training log and does not replace medical advice.
 

@@ -50,6 +50,7 @@ Email: pilzkoma@gmail.com
 - your sign-in, so you stay signed in (in the keychain on iPhone)
 - a workout in progress, so you can continue it after an interruption
 - as a trainer: a copy of your invite code
+- people you blocked in leaderboards (user ID and display name); this list never leaves your device
 
 Storing this on your device is strictly necessary for the features you use (Section 25 (2) no. 2 TDDDG).
 
