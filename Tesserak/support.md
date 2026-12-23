@@ -33,7 +33,7 @@ Yes, for up to 30 days. Open the calendar in the Profile tab and tap the day. Ea
 Tap and hold the player's row on a leaderboard and choose "Report or Block". Reports are reviewed within 24 hours. A blocked player disappears from your Friends leaderboard, but can still appear on the global leaderboards.
 
 **How do I unblock a player?**
-There is no button for this yet. Send me an email with your friend code and the player's name.
+Open Profile → Settings → Blocked players and tap "Unblock".
 
 **How do I turn off sound or change the look?**
 Profile → Settings. There are switches for sound effects and ambient music, and three themes: Zen, Vibrant and Beach.

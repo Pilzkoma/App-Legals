@@ -28,6 +28,7 @@ We collect only the data needed to run the game, save your progress, and show yo
 | Results of Classic (Endless) and Time Attack runs (score, streak, duration, puzzle seed, time) | Gameplay | Leaderboards. Other players only see your best score and when you last played, not your full run history |
 | Daily challenge submissions (score, max streak, duration, seed, mode) | Gameplay | Daily leaderboards and completion history |
 | Level Mode progress and local run history | Gameplay | Saved on-device only |
+| Names of players you blocked | When you block another user | Saved on-device only, so the list of blocked players can show them |
 | Async duel records | Gameplay | Lets you play asynchronous matches against friends |
 | Friendship list | When you add a friend via their code | Friends leaderboard and duel matchmaking |
 | Moderation reports (including any text you write) and blocks | When you report or block another user | To review reports and keep your experience clean |
@@ -76,7 +77,7 @@ We may disclose data if required by law, to respond to a verified legal request,
 You can:
 
 - **Delete your account.** Open **Settings → Account → Delete Account** inside the app. This removes your profile, scores, streaks, daily submissions, friendships, and duels from our servers, along with your reports and blocks. This action cannot be undone. Run history and level progress stored on your device stay there until you delete the app.
-- **Report or block another user.** Tap and hold on a leaderboard row and choose "Report or Block." Blocking hides that user from your Friends leaderboard and prevents duels between you. Blocked users can still appear on the global leaderboards. Reports are reviewed within 24 hours.
+- **Report or block another user.** Tap and hold on a leaderboard row and choose "Report or Block." Blocking hides that user from your Friends leaderboard and prevents duels between you. You can undo it under **Settings → Account → Blocked players**. Blocked users can still appear on the global leaderboards. Reports are reviewed within 24 hours.
 - **Stop using the app** at any time — simply delete it from your device. Data already on our servers can be removed by the Delete Account flow above before you uninstall.
 
 Depending on where you live, you may have additional rights (for example, under the GDPR in the European Economic Area or the CCPA in California) to access, correct, or export your data, and to object to certain processing. Email **pilzkoma@gmail.com** and we will honor valid requests within 30 days.
