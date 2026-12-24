@@ -10,10 +10,10 @@ E-Mail: pilzkoma@gmail.com
 
 ## 1. Kurz gesagt
 
-- AnyRoad hat **keine Konten**, **keinen eigenen Server**, **kein Tracking**, **keine Werbung** und **keine Analyse-Dienste**.
+- AnyRoad hat **keine Konten**, **kein Tracking**, **keine Werbung** und **keine Analyse-Dienste**. Einen eigenen Server gibt es nur für Kartendaten, ohne Zugriffsauswertung.
 - Die App fragt **nicht nach deinem Standort**. Du startest in Berlin und wählst selbst, wo du fährst.
 - Dein Spielstand liegt nur auf deinem Gerät und in dessen Backup. Der Anbieter hat darauf keinen Zugriff.
-- Für die Spielwelt lädt die App Karten von OpenFreeMap und Amazon Web Services. Die Ortssuche und die Auswahlkarte kommen von Apple. Dabei wird technisch bedingt deine IP-Adresse übertragen.
+- Für die Spielwelt lädt die App Karten vom Kartenspeicher des Anbieters bei Cloudflare, von OpenFreeMap und von Amazon Web Services. Die Ortssuche und die Auswahlkarte kommen von Apple. Dabei wird technisch bedingt deine IP-Adresse übertragen.
 
 ## 2. Was auf deinem Gerät gespeichert wird
 
@@ -30,21 +30,23 @@ Für die Neigungssteuerung liest die App den Bewegungssensor. Die Werte werden n
 
 | Dienst | Anbieter | Wofür | Übermittelt |
 |---|---|---|---|
-| OpenFreeMap | Hyperknot Software Kft., Ungarn | Straßen, Gebäude und Flächen | IP-Adresse, angefragter Kartenausschnitt, allgemeine App-Kennung (User-Agent) |
+| AnyRoad-Karten auf Cloudflare R2 | Cloudflare, Inc., USA (Speicher des Anbieters der App) | Detailkarten für Deutschland: Straßen mit Spuren und Breiten, Gebäude mit Dachformen, Bäume, Ampeln, Laternen | IP-Adresse, angefragter Kartenausschnitt, allgemeine App-Kennung (User-Agent) |
+| OpenFreeMap | Hyperknot Software Kft., Ungarn | Straßen, Gebäude und Flächen außerhalb Deutschlands und für die Navigation | IP-Adresse, angefragter Kartenausschnitt, allgemeine App-Kennung (User-Agent) |
 | Terrain Tiles auf Amazon S3 | Amazon Web Services, Inc., USA | Geländehöhen | IP-Adresse, angefragter Kartenausschnitt, allgemeine App-Kennung (User-Agent) |
 | Apple Karten | Apple | Ortssuche und Karte zum Auswählen eines Ziels oder Offline-Gebiets | IP-Adresse, dein Suchbegriff, die Gegend, in der du im Spiel gerade fährst, und der angezeigte Kartenausschnitt |
 
 - Der **Kartenausschnitt** ist die Gegend, in der du im Spiel fährst, durch die deine Route führt oder die du herunterlädst. Er ist nicht dein tatsächlicher Standort.
-- Namen, Konten oder Geräte-IDs sendet die App nicht. Der Anbieter der App erhält von diesen Anfragen nichts.
+- Namen, Konten oder Geräte-IDs sendet die App nicht. Für den eigenen Kartenspeicher sind keine Zugriffsprotokolle eingeschaltet, und der Anbieter der App wertet die Abrufe nicht aus. Cloudflare verarbeitet die IP-Adresse, um die Daten auszuliefern und Angriffe abzuwehren.
 - Bereits geladene Gebiete funktionieren ohne Internet. Dann werden dafür keine Karten abgerufen.
 
 **OpenFreeMap** speichert nach eigenen Angaben in den normalen Zugriffsprotokollen keine IP-Adressen. Fehlerprotokolle können sie enthalten und werden nach 7 Tagen gelöscht. Bei Angriffen kann OpenFreeMap IP-Adressen vorübergehend bis zu 30 Tage speichern. Ausgeliefert werden die Karten über das Netzwerk von Cloudflare.
 
 **Rechtsgrundlage** ist Art. 6 Abs. 1 lit. b DSGVO: Ohne diese Daten kann die App die Spielwelt und die Suche, die du nutzt, nicht bereitstellen.
 
-**Übermittlung in die USA:** Die Höhendaten liegen auf Servern von Amazon Web Services in den USA. Die Übermittlung ist nötig, um die von dir gewählte Gegend zu laden (Art. 49 Abs. 1 lit. b DSGVO).
+**Übermittlung in die USA:** Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO). Die Höhendaten liegen auf Servern von Amazon Web Services in den USA. Die Übermittlung ist nötig, um die von dir gewählte Gegend zu laden (Art. 49 Abs. 1 lit. b DSGVO).
 
 Datenschutzbestimmungen der Anbieter:
+- Cloudflare: https://www.cloudflare.com/privacypolicy/
 - OpenFreeMap: https://openfreemap.org/privacy/
 - Amazon Web Services: https://aws.amazon.com/privacy/
 - Apple Karten: https://www.apple.com/legal/privacy/data/de/apple-maps/

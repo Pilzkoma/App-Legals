@@ -10,10 +10,10 @@ Email: pilzkoma@gmail.com
 
 ## 1. In short
 
-- AnyRoad has **no accounts**, **no server of its own**, **no tracking**, **no ads** and **no analytics services**.
+- AnyRoad has **no accounts**, **no tracking**, **no ads** and **no analytics services**. Its only server of its own stores map data, without analysing access.
 - The app does **not ask for your location**. You start in Berlin and choose where to drive.
 - Your saved game stays on your device and in its backup. The developer has no access to it.
-- To build the world, the app downloads maps from OpenFreeMap and Amazon Web Services. Place search and the map picker are provided by Apple. For technical reasons, your IP address is transmitted in the process.
+- To build the world, the app downloads maps from the provider's map storage at Cloudflare, from OpenFreeMap and from Amazon Web Services. Place search and the map picker are provided by Apple. For technical reasons, your IP address is transmitted in the process.
 
 ## 2. What is stored on your device
 
@@ -30,21 +30,23 @@ For tilt control, the app reads the motion sensor. The values are only used for 
 
 | Service | Provider | Used for | Data transmitted |
 |---|---|---|---|
-| OpenFreeMap | Hyperknot Software Kft., Hungary | Roads, buildings and land areas | IP address, requested map area, general app identifier (user agent) |
+| AnyRoad maps on Cloudflare R2 | Cloudflare, Inc., USA (storage of the app's provider) | Detailed maps of Germany: roads with lanes and widths, buildings with roof shapes, trees, traffic lights, street lamps | IP address, requested map area, general app identifier (user agent) |
+| OpenFreeMap | Hyperknot Software Kft., Hungary | Roads, buildings and land areas outside Germany and for navigation | IP address, requested map area, general app identifier (user agent) |
 | Terrain Tiles on Amazon S3 | Amazon Web Services, Inc., USA | Terrain elevation | IP address, requested map area, general app identifier (user agent) |
 | Apple Maps | Apple | Place search and the map for picking a destination or offline area | IP address, your search term, the area you are currently driving in within the game, and the map area shown |
 
 - The **map area** is the area you drive in within the game, that your route passes through, or that you download. It is not your actual location.
-- The app does not send names, accounts or device IDs. The developer receives nothing from these requests.
+- The app does not send names, accounts or device IDs. Access logs are switched off for the app's own map storage, and the developer does not analyse the requests. Cloudflare processes the IP address to deliver the data and to fend off attacks.
 - Areas you have already downloaded work without internet. No maps are requested for them.
 
 **OpenFreeMap** states that its regular access logs contain no IP addresses. Error logs may contain them and are deleted after 7 days. During attacks, OpenFreeMap may temporarily store IP addresses for up to 30 days. The maps are delivered through Cloudflare's network.
 
 **Legal basis** is Art. 6(1)(b) GDPR: without this data, the app cannot provide the game world and the search you use.
 
-**Transfer to the USA:** the elevation data is hosted on Amazon Web Services servers in the USA. The transfer is necessary to load the area you chose (Art. 49(1)(b) GDPR).
+**Transfer to the USA:** Cloudflare is certified under the EU-US Data Privacy Framework (Art. 45 GDPR). The elevation data is hosted on Amazon Web Services servers in the USA. The transfer is necessary to load the area you chose (Art. 49(1)(b) GDPR).
 
 Privacy policies of the providers:
+- Cloudflare: https://www.cloudflare.com/privacypolicy/
 - OpenFreeMap: https://openfreemap.org/privacy/
 - Amazon Web Services: https://aws.amazon.com/privacy/
 - Apple Maps: https://www.apple.com/legal/privacy/data/en/apple-maps/
