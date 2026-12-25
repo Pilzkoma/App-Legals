@@ -1,6 +1,6 @@
 # Datenschutzerklärung — SteuerPilot
 
-**Stand:** 23. Dezember 2026
+**Stand:** 25. Dezember 2026
 
 SteuerPilot für das iPhone zeigt dir deine Finanzen: Vermögen, Umsätze, Depot und Belege, dazu eine geschätzte Steuererstattung. Die Daten legst du in der zugehörigen Web-App an. Die iPhone-App zeigt sie an, ändert Kategorien und erfasst Belege. Diese Erklärung gilt für die iPhone-App und für das Konto, das sie mit der Web-App teilt.
 
@@ -29,7 +29,7 @@ Diese Inhalte liegen nur verschlüsselt auf dem Server:
 - Wertpapiere, Transaktionen und Kurse deines Depots
 - Sachwerte und Schulden
 - Angaben zur Steuererklärung, zum Beispiel Lohn, Abzüge, Familienstand und Kirchensteuer. Die Kirchensteuer kann auf deine Religion schließen lassen.
-- Belege: Bild, Titel, Betrag, Datum und Kategorie
+- Belege: Bild oder PDF, Titel, Händler, Betrag, Datum, Kategorie und Notiz
 
 Der Schlüssel dafür ist mit deinem Passwort gesichert. Der Anbieter kennt ihn nicht und kann deine Inhalte auch auf Anfrage nicht entschlüsseln.
 
@@ -51,9 +51,11 @@ Bei jeder Verbindung zu Firebase werden technisch bedingt deine **IP-Adresse** u
 
 Diese Speicherung ist für die von dir genutzten Funktionen unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
 
-## 3. Fotos und Face ID
+## 3. Kamera, Fotos, Dateien und Face ID
 
-- **Fotos:** Ein Belegbild wählst du selbst über die Fotoauswahl von iOS aus. Die App erhält nur dieses Bild und hat keinen Zugriff auf deine übrige Mediathek.
+- **Kamera:** Die App nutzt die Kamera nur, wenn du einen Beleg scannst, und erst nach deiner Zustimmung. Du kannst sie in den iOS-Einstellungen jederzeit widerrufen.
+- **Fotos und Dateien:** Ein Belegbild oder PDF wählst du selbst über die Auswahl von iOS aus. Die App erhält nur diese Datei und hat keinen Zugriff auf deine übrige Mediathek oder deine übrigen Dateien.
+- **Texterkennung:** Produkt, Händler, Betrag, Datum und Kategorie liest die App direkt auf deinem iPhone aus dem Beleg. Dafür wird nichts an uns oder andere übertragen. Du kannst alle Angaben vor dem Speichern ändern.
 - **Face ID und Touch ID:** Die Prüfung macht iOS. Die App erhält keine biometrischen Daten.
 
 ## 4. Empfänger und Speicherort

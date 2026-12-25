@@ -29,10 +29,10 @@ Das Zurücksetzen läuft über die Web-App. Du brauchst dafür deinen Wiederhers
 Für das Jahr muss in der Web-App eine Erklärung angelegt sein. Bei Zusammenveranlagung braucht die Schätzung die Angabe, dass dein Partner keinen eigenen Lohn hatte. Einkünfte aus selbstständiger Arbeit unterstützt die App nicht.
 
 **Wie erfasse ich einen Beleg?**
-Fotografiere ihn mit der Kamera-App. Tippe dann in SteuerPilot unter „Belege“ auf das Plus und wähle das Foto aus.
+Tippe unter „Belege“ auf das Plus. Du kannst den Beleg scannen, ein Foto auswählen oder ein PDF öffnen. Die App liest Produkt, Händler, Betrag und Datum selbst aus. Prüfe die Angaben, bevor du speicherst.
 
-**Warum wird mein PDF-Beleg nicht angezeigt?**
-Die iPhone-App zeigt nur Bilder. PDFs siehst du in der Web-App.
+**Kann ich PDF-Belege nutzen?**
+Ja. In der Vorschau siehst du die erste Seite.
 
 **Woher kommen die Kurse im Depot?**
 Aus deinen synchronisierten Daten. Die Web-App aktualisiert sie. Das Datum steht unter dem Depotwert.

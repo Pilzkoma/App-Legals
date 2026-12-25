@@ -1,6 +1,6 @@
 # Privacy Policy — SteuerPilot
 
-**Last updated:** December 23, 2026
+**Last updated:** December 25, 2026
 
 SteuerPilot for iPhone shows your finances: net worth, transactions, portfolio and receipts, plus an estimated tax refund. You create the data in the companion web app. The iPhone app displays it, changes categories and adds receipts. This policy covers the iPhone app and the account it shares with the web app. The German version is the binding one.
 
@@ -29,7 +29,7 @@ This content is stored on the server only in encrypted form:
 - securities, trades and prices in your portfolio
 - assets and debts
 - tax return details such as salary, deductions, marital status and church tax. Church tax may allow conclusions about your religion.
-- receipts: image, title, amount, date and category
+- receipts: image or PDF, title, merchant, amount, date, category and note
 
 The key is protected by your password. The developer does not know it and cannot decrypt your content, even on request.
 
@@ -51,9 +51,11 @@ Every connection to Firebase technically transmits your **IP address** and detai
 
 This storage is strictly necessary for the features you use (Section 25 (2) no. 2 TDDDG).
 
-## 3. Photos and Face ID
+## 3. Camera, photos, files and Face ID
 
-- **Photos:** you choose a receipt image yourself in the iOS photo picker. The app receives only that image and has no access to the rest of your library.
+- **Camera:** the app uses the camera only when you scan a receipt, and only after you have agreed. You can withdraw this at any time in the iOS settings.
+- **Photos and files:** you choose a receipt image or PDF yourself in the iOS picker. The app receives only that file and has no access to the rest of your photo library or files.
+- **Text recognition:** the app reads product, merchant, amount, date and category from the receipt directly on your iPhone. Nothing is sent to us or anyone else for this. You can change every entry before saving.
 - **Face ID and Touch ID:** iOS does the check. The app receives no biometric data.
 
 ## 4. Recipients and storage location
