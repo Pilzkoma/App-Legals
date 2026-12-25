@@ -1,10 +1,10 @@
-# Datenschutzerklärung — Hantelwerkbank
+# Datenschutzerklärung — Hantelwerk
 
-**Stand:** 24. Dezember 2026
+**Stand:** 25. Dezember 2026
 
 Die App hieß bis Version 1.2 „Trainix“.
 
-Hantelwerkbank ist ein Trainingstagebuch für iPhone und Apple Watch: Übungen, Sätze, Wiederholungen und Gewichte, Cardio, Körpergewicht und Körpermaße.
+Hantelwerk ist ein Trainingstagebuch für iPhone und Apple Watch: Übungen, Sätze, Wiederholungen und Gewichte, Cardio, Körpergewicht und Körpermaße.
 
 ## Verantwortlich
 Lasse Westphal
@@ -12,13 +12,13 @@ E-Mail: pilzkoma@gmail.com
 
 ## 1. Kurz gesagt
 
-- Hantelwerkbank hat **keine Konten**, **keinen eigenen Server**, **kein Tracking**, **keine Werbung** und **keine Analyse- oder Drittanbieter-SDKs**.
+- Hantelwerk hat **keine Konten**, **keinen eigenen Server**, **kein Tracking**, **keine Werbung** und **keine Analyse- oder Drittanbieter-SDKs**.
 - Der Anbieter erhebt **keine personenbezogenen Daten**. Alles, was du einträgst, liegt auf deinen Geräten und in deinem privaten iCloud.
 
 ## 2. Wo deine Daten gespeichert werden
 
-- **Auf deinen Geräten und in deinem privaten iCloud:** Übungen, Trainingseinträge, Pläne, Cardio-Einheiten, in Hantelwerkbank eingetragenes Körpergewicht und Körpermaße. Die Synchronisierung zwischen iPhone und Apple Watch läuft über die private CloudKit-Datenbank deines Apple-Accounts. Der Anbieter hat darauf keinen Zugriff. Apple verarbeitet diese Daten als Anbieter von iCloud nach der Datenschutzrichtlinie von Apple.
-- **Nur auf deinem iPhone:** Fortschrittsfotos. Sie werden nicht mit iCloud synchronisiert und sind nur in der Gerätesicherung deines iPhones enthalten. Fotos wählst du selbst über die Fotoauswahl von iOS aus. Hantelwerkbank hat keinen Zugriff auf deine übrige Mediathek.
+- **Auf deinen Geräten und in deinem privaten iCloud:** Übungen, Trainingseinträge, Pläne, Cardio-Einheiten, in Hantelwerk eingetragenes Körpergewicht und Körpermaße. Die Synchronisierung zwischen iPhone und Apple Watch läuft über die private CloudKit-Datenbank deines Apple-Accounts. Der Anbieter hat darauf keinen Zugriff. Apple verarbeitet diese Daten als Anbieter von iCloud nach der Datenschutzrichtlinie von Apple.
+- **Nur auf deinem iPhone:** Fortschrittsfotos. Sie werden nicht mit iCloud synchronisiert und sind nur in der Gerätesicherung deines iPhones enthalten. Fotos wählst du selbst über die Fotoauswahl von iOS aus. Hantelwerk hat keinen Zugriff auf deine übrige Mediathek.
 - **Einstellungen** (z. B. Pausentimer) liegen nur auf dem jeweiligen Gerät. Dein Wochenziel wird über dein privates iCloud mit der Apple Watch abgeglichen.
 - **Direkt zwischen Apple Watch und iPhone:** Beginn und Ende eines auf der Watch gestarteten Trainings, damit das iPhone es nicht doppelt speichert.
 
@@ -28,15 +28,15 @@ Nur wenn du die Health-Synchronisierung in der App einschaltest:
 
 | Zugriff | Wofür |
 |---|---|
-| Körpergewicht lesen und schreiben | Gewichtsverlauf aus Health anzeigen und neue Einträge aus Hantelwerkbank dort speichern |
+| Körpergewicht lesen und schreiben | Gewichtsverlauf aus Health anzeigen und neue Einträge aus Hantelwerk dort speichern |
 | Workouts lesen und schreiben | Kraft- und Cardio-Trainings als Workouts speichern; prüfen, ob ein Training schon gespeichert ist, damit es nicht doppelt erscheint |
 | Puls und aktive Kalorien (Apple Watch) | Anzeige während eines auf der Watch gestarteten Trainings |
 
-Gewichtswerte aus Health liest Hantelwerkbank bei Bedarf und zeigt sie an. Sie werden nicht in der synchronisierten Datenbank gespeichert und nicht an iCloud übertragen. Das zuletzt gemessene Gewicht liegt zusätzlich auf dem Gerät für das Widget. Gewicht, das du selbst in Hantelwerkbank einträgst, ist ein Hantelwerkbank-Eintrag und wird wie unter 2. beschrieben synchronisiert. Health-Daten werden nicht für Werbung, Marketing oder andere Zwecke verwendet. Du kannst die Berechtigungen jederzeit in der Health-App widerrufen.
+Gewichtswerte aus Health liest Hantelwerk bei Bedarf und zeigt sie an. Sie werden nicht in der synchronisierten Datenbank gespeichert und nicht an iCloud übertragen. Das zuletzt gemessene Gewicht liegt zusätzlich auf dem Gerät für das Widget. Gewicht, das du selbst in Hantelwerk einträgst, ist ein Hantelwerk-Eintrag und wird wie unter 2. beschrieben synchronisiert. Health-Daten werden nicht für Werbung, Marketing oder andere Zwecke verwendet. Du kannst die Berechtigungen jederzeit in der Health-App widerrufen.
 
 ## 4. Siri, Kurzbefehle und Steuerelemente
 
-Wenn du Hantelwerkbank über Siri, die Kurzbefehle-App oder das Kontrollzentrum nutzt (z. B. „Gewicht in Hantelwerk eintragen“), verarbeitet iOS deine Eingabe. Hantelwerkbank erhält nur das Ergebnis, etwa den genannten Gewichtswert, und speichert es wie einen normalen Eintrag.
+Wenn du Hantelwerk über Siri, die Kurzbefehle-App oder das Kontrollzentrum nutzt (z. B. „Gewicht in Hantelwerk eintragen“), verarbeitet iOS deine Eingabe. Hantelwerk erhält nur das Ergebnis, etwa den genannten Gewichtswert, und speichert es wie einen normalen Eintrag.
 
 ## 5. Trainingspläne teilen
 
@@ -45,7 +45,7 @@ Einen Plan gibst du nur weiter, wenn du ihn selbst teilst, als Link oder QR-Code
 - **Enthalten sind:** Name des Plans, Übungen mit Muskelgruppe und Reihenfolge, Wiederholungsziele, Pausen und Gewichtsschritte. Bei eigenen Übungen und beim Plan ist das der Name, den du vergeben hast.
 - **Nicht enthalten sind:** deine Gewichte, Trainingseinträge, Notizen, Trainingstage und Health-Daten.
 - **Übertragung:** Der Plan steckt vollständig im Link. Du entscheidest, wem du ihn über welche App schickst. Für diese App gilt deren eigene Datenschutzerklärung. Wer den Link hat, kann den Plan sehen. Zurückholen lässt er sich nicht.
-- **Webseite:** Ist Hantelwerkbank nicht installiert, öffnet der Link eine Seite bei GitHub Pages (`pilzkoma.github.io`). Der Plan steht im Teil hinter dem `#`, den der Browser nicht an die Seite überträgt. Er wird nur im Browser angezeigt. GitHub verarbeitet als Betreiber beim Aufruf technische Daten wie die IP-Adresse, siehe die [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement). Rechtsgrundlage ist das berechtigte Interesse, geteilte Pläne auch ohne App anzeigen zu können (Art. 6 Abs. 1 lit. f DSGVO).
+- **Webseite:** Ist Hantelwerk nicht installiert, öffnet der Link eine Seite bei GitHub Pages (`pilzkoma.github.io`). Der Plan steht im Teil hinter dem `#`, den der Browser nicht an die Seite überträgt. Er wird nur im Browser angezeigt. GitHub verarbeitet als Betreiber beim Aufruf technische Daten wie die IP-Adresse, siehe die [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement). Rechtsgrundlage ist das berechtigte Interesse, geteilte Pläne auch ohne App anzeigen zu können (Art. 6 Abs. 1 lit. f DSGVO).
 
 ## 6. Rechtsgrundlage und Speicherdauer
 
