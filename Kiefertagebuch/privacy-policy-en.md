@@ -1,8 +1,8 @@
-# Privacy Policy — CMDiary
+# Privacy Policy — Schmerzbuch
 
-**Last updated:** December 23, 2026
+**Last updated:** December 25, 2026
 
-CMDiary is a diary for jaw pain. You record how much it hurts on the left and right side and can turn your entries into a PDF for your doctor's appointment. The app is available for iPhone and Android. The German version is the binding one.
+Schmerzbuch (formerly CMDiary) is a pain diary, currently for the jaw and the head. You record where and how much it hurts and can turn your entries into a PDF for your doctor's appointment. The app is available for iPhone and Android. The German version is the binding one.
 
 ## Controller
 Lasse Westphal
@@ -10,17 +10,18 @@ Email: pilzkoma@gmail.com
 
 ## 1. In short
 
-- CMDiary has **no accounts**, **no server**, **no tracking**, **no ads** and **no analytics services**.
+- Schmerzbuch has **no accounts**, **no server**, **no tracking**, **no ads** and **no analytics services**.
 - The app itself makes **no internet connections**.
 - Your entries are health data. They are stored on your device. The developer does not receive them and cannot see them.
 - The PDF leaves your device only if you share it yourself.
 
 ## 2. What is stored on your device
 
-- **Diary:** date, time of day (morning, noon, evening or all day), pain level from 0 to 10 for left and right, and your note if you write one
-- **Settings:** whether the reminder is on and at what time it appears
+- **Diary:** date, time of day (morning, noon, evening or all day), pain level from 0 to 10, and your note if you write one
+- **Also for the head topic, only if you enter it:** painful areas, duration, medication, symptoms (nausea, sensitivity to light and noise, aura) and whether you had your period
+- **Settings:** which topics you use, whether the reminder is on and at what time it appears
 
-CMDiary does not access Apple Health, Health Connect, photos, contacts, camera, microphone or location.
+Schmerzbuch does not access Apple Health, Health Connect, photos, contacts, camera, microphone or location.
 
 ## 3. Backups
 
@@ -29,15 +30,17 @@ CMDiary does not access Apple Health, Health Connect, photos, contacts, camera, 
 | **iPhone** | It is part of the normal device backup. If you have turned on iCloud Backup, it is therefore also in your iCloud backup at Apple. If you back up to a computer, it is stored there. This way it is not lost when you move to a new iPhone. |
 | **Android** | It is excluded from Google's cloud backup. It moves along only if you transfer your data directly from device to device to a new phone. |
 
-On iPhone, you decide in the iOS settings whether and where your device is backed up. The developer of CMDiary has no access to these backups. Apple's privacy policy applies to iCloud Backup: https://www.apple.com/legal/privacy/en-ww/
+On iPhone, you decide in the iOS settings whether and where your device is backed up. The developer of Schmerzbuch has no access to these backups. Apple's privacy policy applies to iCloud Backup: https://www.apple.com/legal/privacy/en-ww/
 
 ## 4. Sharing the PDF
 
-The PDF contains the entries of the selected period with date, time of day, pain level and note, plus a short summary. It does not contain your name unless you wrote it in a note.
+The PDF contains everything from the entries of the selected topics and period, plus a short summary. If you select several topics, it also shows how often the pain occurs on the same day. It does not contain your name unless you wrote it in a note.
 
 You choose which person or app receives the PDF. After that, the privacy policy of the recipient or app applies, for example that of your email provider. Think carefully about who you send health data to.
 
 On Android, the app places the PDF in its cache for sharing. Once it is older than one day, the app deletes it the next time it starts.
+
+**Requesting a topic:** the menu item “Thema wünschen” opens your email app with a prepared message to the developer. It contains nothing from your diary and is only sent if you send it yourself.
 
 ## 5. Reminder
 
@@ -69,7 +72,7 @@ Under the GDPR you have the right of access, rectification, erasure, restriction
 
 ## 9. Not a medical device
 
-CMDiary only documents what you enter yourself. The app does not make diagnoses, does not recommend treatment and does not replace a doctor.
+Schmerzbuch only documents what you enter yourself. The app does not make diagnoses, does not recommend treatment and does not replace a doctor.
 
 ## 10. Changes
 
