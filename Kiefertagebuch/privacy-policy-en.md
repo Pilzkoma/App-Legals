@@ -2,7 +2,7 @@
 
 **Last updated:** December 25, 2026
 
-Schmerzbuch (formerly CMDiary) is a pain diary, currently for the jaw and the head. You record where and how much it hurts and can turn your entries into a PDF for your doctor's appointment. The app is available for iPhone and Android. The German version is the binding one.
+Schmerzbuch (formerly CMDiary) is a diary for jaw pain, headaches and mental strain. You record how you are doing and can turn your entries into a PDF for your doctor's appointment. The app is available for iPhone and Android. The German version is the binding one.
 
 ## Controller
 Lasse Westphal
@@ -19,6 +19,7 @@ Email: pilzkoma@gmail.com
 
 - **Diary:** date, time of day (morning, noon, evening or all day), pain level from 0 to 10, and your note if you write one
 - **Also for the head topic, only if you enter it:** painful areas, duration, medication, symptoms (nausea, sensitivity to light and noise, aura) and whether you had your period
+- **For the mental topic, only if you enter it:** how much strain there was (0 to 10), feelings (for example emptiness, depressed mood, self-hatred or anxiety), what came along (for example poor sleep, a panic attack or your period) and what helped
 - **Settings:** which topics you use, whether the reminder is on and at what time it appears
 
 Schmerzbuch does not access Apple Health, Health Connect, photos, contacts, camera, microphone or location.
@@ -34,13 +35,15 @@ On iPhone, you decide in the iOS settings whether and where your device is backe
 
 ## 4. Sharing the PDF
 
-The PDF contains everything from the entries of the selected topics and period, plus a short summary. If you select several topics, it also shows how often the pain occurs on the same day. It does not contain your name unless you wrote it in a note.
+The PDF contains everything from the entries of the selected topics and period, plus a short summary. If you select several topics, it also shows what occurred on the same day and how often. The mental topic is never preselected if you use other topics as well. You add it yourself. It does not contain your name unless you wrote it in a note.
 
 You choose which person or app receives the PDF. After that, the privacy policy of the recipient or app applies, for example that of your email provider. Think carefully about who you send health data to.
 
 On Android, the app places the PDF in its cache for sharing. Once it is older than one day, the app deletes it the next time it starts.
 
 **Requesting a topic:** the menu item “Thema wünschen” opens your email app with a prepared message to the developer. It contains nothing from your diary and is only sent if you send it yourself.
+
+**Help in the mental topic:** the app always shows the numbers of the German crisis line TelefonSeelsorge and the emergency services there, whatever you enter. Tapping a number opens your phone app. “Chat und Mail” opens the TelefonSeelsorge website in your browser, where its own privacy policy applies. Nothing from your diary is transmitted, and the app does not store whether you use the help.
 
 ## 5. Reminder
 

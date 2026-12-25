@@ -20,11 +20,14 @@ Ich antworte in der Regel innerhalb weniger Tage.
 **Wie trage ich etwas ein?**
 Tippe auf „Eintragen“. Wähle die Tageszeit, tippe auf die schmerzenden Stellen und stell mit dem Regler die Stärke ein. Der Kopf ist wie im Spiegel: Links im Bild ist deine linke Seite.
 
-**Wie wechsle ich zwischen Kiefer und Kopf?**
+**Wie wechsle ich zwischen den Themen?**
 Tippe oben links auf den Namen des Themas. Dort kannst du auch Themen ein- und ausblenden oder dir ein neues wünschen. Ausgeblendete Themen behalten ihre Einträge.
 
 **Wie trage ich einen schmerzfreien Tag ein?**
 Öffne „Eintragen“ und tippe auf „Schmerzfrei“, ohne etwas zu verstellen. Im Kalender erscheint dann ein Kreis. Ein Tag ohne Eintrag bleibt leer.
+
+**Was ist das Thema Mental?**
+Ein Tagebuch dafür, wie es dir geht: Gefühle, wie belastend es war und was geholfen hat. Ein Tag ohne Belastung heißt dort „Guter Tag“. Die App bewertet deine Einträge nicht und reagiert nicht darauf. Brauchst du jemanden zum Reden, erreichst du die Telefonseelsorge anonym, kostenlos und rund um die Uhr unter **116 123** (Österreich: 142, Schweiz: 143). In einer akuten Gefahr ruf die **112** an.
 
 **Kann ich etwas nachtragen oder ändern?**
 Ja. Tippe im Kalender auf den Tag und dann auf „Eintragen“ oder auf den vorhandenen Eintrag. Pro Thema und Tageszeit gibt es einen Eintrag, neues Speichern ersetzt den alten.
@@ -36,7 +39,7 @@ Bis 4 Uhr geht die App davon aus, dass du noch den Abend davor einträgst. Du ka
 Prüfe in den Geräteeinstellungen, ob Mitteilungen für Schmerzbuch erlaubt sind. Hast du an dem Tag schon bei jedem Thema etwas eingetragen, bleibt die Erinnerung aus. Auf dem iPhone plant die App 60 Tage im Voraus. Öffnest du sie so lange nicht, hört die Erinnerung auf. Auf Android kann sie einige Minuten später kommen.
 
 **Wie bekomme ich die PDF für den Arzttermin?**
-Tippe oben rechts auf das Zahnrad, wähle 30 Tage, 90 Tage oder Alles und die Themen und tippe auf „PDF teilen“.
+Tippe oben rechts auf das Zahnrad und dann auf „PDF teilen“. Wähle 30 Tage, 90 Tage oder Alles und die Themen und tippe noch einmal auf „PDF teilen“. „Mental“ ist nur dabei, wenn du es einschaltest.
 
 **Was passiert bei einem neuen Handy?**
 Auf dem iPhone ist das Tagebuch in deiner normalen Gerätesicherung enthalten. Auf Android wird es nicht in der Google-Cloud gesichert. Übertrage deine Daten dort beim Einrichten direkt vom alten auf das neue Handy. Zwischen iPhone und Android lässt sich das Tagebuch nicht übertragen.
@@ -56,7 +59,8 @@ Questions, bugs or feature requests? Email me at **pilzkoma@gmail.com** and incl
 
 Schmerzbuch is a diary, not a medical device. It does not make diagnoses and does not replace a doctor.
 
-- **PDF:** tap the gear icon, choose a period and tap “PDF teilen” (share PDF).
+- **PDF:** tap the gear icon, then “PDF teilen” (share PDF), choose a period and the topics and tap “PDF teilen” again.
+- **Mental:** a diary of feelings, strain and what helped. If you need someone to talk to in Germany, call 116 123 (free, anonymous, around the clock). In an emergency call 112.
 - **New phone:** on iPhone, the diary is part of your device backup. On Android, it is not in Google's cloud backup. Transfer your data directly from the old phone to the new one.
 - **Delete:** tap an entry and choose “Eintrag löschen”, or delete the app to remove everything.
 

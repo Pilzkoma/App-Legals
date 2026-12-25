@@ -2,7 +2,7 @@
 
 **Stand:** 25. Dezember 2026
 
-Schmerzbuch (früher CMDiary) ist ein Tagebuch für Schmerzen, zurzeit für Kiefer und Kopf. Du trägst ein, wo und wie stark es schmerzt, und kannst daraus eine PDF für deinen Arzttermin erstellen. Die App gibt es für iPhone und Android.
+Schmerzbuch (früher CMDiary) ist ein Tagebuch für Schmerzen an Kiefer und Kopf und für psychische Belastung. Du trägst ein, wie es dir geht, und kannst daraus eine PDF für deinen Arzttermin erstellen. Die App gibt es für iPhone und Android.
 
 ## Verantwortlich
 Lasse Westphal
@@ -19,6 +19,7 @@ E-Mail: pilzkoma@gmail.com
 
 - **Tagebuch:** Datum, Tageszeit (Morgens, Mittags, Abends oder Ganztags), Schmerzstärke von 0 bis 10 und deine Notiz, falls du eine schreibst
 - **Zusätzlich beim Thema Kopf, nur wenn du es angibst:** schmerzende Stellen, Dauer, Medikament, Begleitsymptome (Übelkeit, Licht- und Lärmempfindlichkeit, Aura) und ob du deine Periode hattest
+- **Beim Thema Mental, nur wenn du es angibst:** wie belastend es war (0 bis 10), Gefühle (zum Beispiel Leere, depressive Stimmung, Selbsthass oder Angst), was dazukam (zum Beispiel schlechter Schlaf, Panikattacke oder Periode) und was geholfen hat
 - **Einstellungen:** welche Themen du nutzt, ob die Erinnerung an ist und um wie viel Uhr sie kommt
 
 Schmerzbuch greift nicht auf Apple Health, Health Connect, Fotos, Kontakte, Kamera, Mikrofon oder Standort zu.
@@ -34,13 +35,15 @@ Auf dem iPhone entscheidest du in den iOS-Einstellungen, ob und wo dein Gerät g
 
 ## 4. PDF teilen
 
-Die PDF enthält alle Angaben aus den Einträgen der gewählten Themen und des gewählten Zeitraums sowie eine kurze Zusammenfassung. Wählst du mehrere Themen, zeigt sie auch, wie oft die Schmerzen am selben Tag auftreten. Dein Name steht nicht darin, außer du hast ihn in eine Notiz geschrieben.
+Die PDF enthält alle Angaben aus den Einträgen der gewählten Themen und des gewählten Zeitraums sowie eine kurze Zusammenfassung. Wählst du mehrere Themen, zeigt sie auch, was wie oft am selben Tag zusammenkommt. Das Thema Mental ist nie vorausgewählt, wenn du auch andere Themen nutzt. Du schaltest es selbst dazu. Dein Name steht nicht darin, außer du hast ihn in eine Notiz geschrieben.
 
 Du wählst selbst, an wen oder an welche App die PDF geht. Danach gelten die Datenschutzbestimmungen des Empfängers oder der App, zum Beispiel deines E-Mail-Anbieters. Überlege dir bei Gesundheitsdaten gut, wem du sie schickst.
 
 Auf Android legt die App die PDF zum Teilen in ihren Zwischenspeicher. Ist sie älter als einen Tag, löscht die App sie beim nächsten Start.
 
 **Thema wünschen:** Dieser Menüpunkt öffnet dein E-Mail-Programm mit einer vorbereiteten Nachricht an den Anbieter. Sie enthält nichts aus deinem Tagebuch. Verschickt wird sie nur, wenn du sie selbst absendest.
+
+**Hilfe beim Thema Mental:** Die App zeigt dort immer die Nummern der Telefonseelsorge und des Notrufs, egal was du einträgst. Tippst du eine Nummer an, öffnet sich deine Telefon-App. „Chat und Mail“ öffnet die Webseite der Telefonseelsorge im Browser. Dafür gilt deren Datenschutzerklärung. Aus deinem Tagebuch wird dabei nichts übertragen, und die App speichert nicht, ob du die Hilfe nutzt.
 
 ## 5. Erinnerung
 
