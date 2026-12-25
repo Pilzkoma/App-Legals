@@ -1,6 +1,6 @@
 # Datenschutzerklärung – BuchWelt
 
-**Stand:** 23. Dezember 2026
+**Stand:** 25. Dezember 2026
 
 Diese Datenschutzerklärung beschreibt, welche Daten die App **BuchWelt** (im Folgenden „die App“) verarbeitet, wo sie gespeichert werden und welche Rechte du hast. Sie gilt für iPhone und Android. Die Abschnitte 1 bis 6 beschreiben die iPhone-App; was auf Android anders ist, steht in Abschnitt 7.
 
@@ -14,7 +14,7 @@ E-Mail: pilzkoma@gmail.com
 - Kein Konto, kein Login, kein BuchWelt-Server.
 - Deine Bibliothek liegt auf deinem iPhone und in deiner privaten iCloud. Der Anbieter hat darauf keinen Zugriff.
 - Kein Tracking, keine Werbung, keine Analyse-Tools. Die iPhone-App enthält keine Drittanbieter-SDKs, die Android-App nutzt Google ML Kit zum Scannen (siehe Abschnitt 7).
-- Um Bücher zu finden, fragt die App öffentliche Buchdatenbanken ab (Google Books, lobid.org, Open Library).
+- Um Bücher zu finden, fragt die App öffentliche Buchdatenbanken ab (Google Books, Deutsche Nationalbibliothek, lobid.org, Open Library).
 - KI-Funktionen laufen standardmäßig mit Apple Intelligence auf deinem Gerät. Nur wenn du selbst einen eigenen API-Schlüssel hinterlegst und zustimmst, gehen Daten an den von dir gewählten KI-Anbieter.
 
 ## 2. Welche Daten verarbeitet die App?
@@ -43,15 +43,16 @@ Erinnerungen sind lokale Mitteilungen, die das iPhone selbst plant. Dafür werde
 ## 4. Netzwerk-Aufrufe und Empfänger
 
 ### 4.1 Buchdatenbanken
-Wenn du ein Buch scannst, eine ISBN eintippst, ein Cover fotografierst, „Entdecken“ öffnest, KI-Empfehlungen für neue Bücher holst, ohne KI eine Buchbeschreibung lädst oder die App fehlende Genres ergänzt, fragt sie diese Dienste ab:
+Wenn du ein Buch scannst, eine ISBN eintippst, eine Buchreihe suchst oder hinzufügst, ein Cover fotografierst, „Entdecken“ öffnest, KI-Empfehlungen für neue Bücher holst, ohne KI eine Buchbeschreibung lädst oder die App fehlende Genres ergänzt, fragt sie diese Dienste ab:
 
 | Dienst | Anbieter | Übermittelt |
 |---|---|---|
 | Google Books API | Google LLC, USA | ISBN oder Suchbegriff (Titel, Autor, Genre, auf dem Cover erkannter Text), Sprachfilter |
+| Katalog der Deutschen Nationalbibliothek | Deutsche Nationalbibliothek, Frankfurt am Main und Leipzig | ISBN, Titel des Buchs oder der Reihe, Nachname des Autors |
 | lobid.org | Hochschulbibliothekszentrum NRW (hbz), Köln | ISBN |
 | Open Library | Internet Archive, USA | ISBN |
 
-lobid.org wird nur gefragt, wenn Google Books kein Ergebnis liefert, Open Library nur, wenn auch lobid.org keines liefert.
+Die Deutsche Nationalbibliothek wird nur gefragt, wenn du eine Buchreihe scannst oder suchst. lobid.org wird nur gefragt, wenn Google Books kein Ergebnis liefert, Open Library nur, wenn auch lobid.org keines liefert.
 
 Technisch bedingt werden dabei deine **IP-Adresse** und eine allgemeine App-Kennung (User-Agent, Bundle-ID) übertragen. Cover-Bilder lädt die App direkt von den Servern dieser Dienste (meist `books.google.com`). Auch dabei wird deine IP-Adresse übertragen. Namen, Konten oder Geräte-IDs werden nicht gesendet, und deine Bibliothek wird nie als Ganzes übertragen.
 
@@ -65,6 +66,7 @@ Rechtsgrundlagen:
 
 Datenschutzbestimmungen der Anbieter:
 - Google: https://policies.google.com/privacy
+- Deutsche Nationalbibliothek: https://www.dnb.de/datenschutz
 - hbz/lobid: https://www.hbz-nrw.de/datenschutz
 - Internet Archive: https://archive.org/about/terms.php
 

@@ -1,6 +1,6 @@
 # Privacy Policy – BuchWelt
 
-**Last updated:** 23 December 2026
+**Last updated:** 25 December 2026
 
 This policy explains which data the **BuchWelt** app ("the app") processes, where it is stored and what your rights are. It covers iPhone and Android. Sections 1 to 6 describe the iPhone app; section 7 explains what is different on Android. The German version is authoritative.
 
@@ -14,7 +14,7 @@ Email: pilzkoma@gmail.com
 - No account, no login, no BuchWelt server.
 - Your library is stored on your iPhone and in your private iCloud. The developer has no access to it.
 - No tracking, no ads, no analytics tools. The iPhone app contains no third-party SDKs; the Android app uses Google ML Kit for scanning (see section 7).
-- To find books, the app queries public book databases (Google Books, lobid.org, Open Library).
+- To find books, the app queries public book databases (Google Books, German National Library, lobid.org, Open Library).
 - By default, AI features run with Apple Intelligence on your device. Data only goes to an AI provider if you add your own API key and agree.
 
 ## 2. Data the app processes
@@ -41,8 +41,11 @@ When you scan or type an ISBN, photograph a cover, open "Entdecken" (Discover), 
 | Service | Provider | Data sent |
 |---|---|---|
 | Google Books API | Google LLC, USA | ISBN or search term (title, author, genre, text recognised on the cover), language filter |
+| Catalogue of the German National Library | Deutsche Nationalbibliothek, Frankfurt am Main and Leipzig, Germany | ISBN, title of the book or series, surname of the author |
 | lobid.org | hbz (North Rhine-Westphalian Library Service Centre), Cologne, Germany | ISBN |
 | Open Library | Internet Archive, USA | ISBN |
+
+The German National Library is only asked when you scan or search for a book series.
 
 Your **IP address** and a generic app identifier (user agent, bundle ID) are transmitted for technical reasons. Cover images are loaded directly from these services (mostly `books.google.com`), which also transmits your IP address. No names, accounts or device IDs are sent, and your library is never sent as a whole.
 
