@@ -1,6 +1,6 @@
 # Datenschutzerklärung — Schmerzbuch
 
-**Stand:** 25. Dezember 2026
+**Stand:** 26. Dezember 2026
 
 Schmerzbuch (früher CMDiary) ist ein Tagebuch für Schmerzen an Kiefer und Kopf und für psychische Belastung. Du trägst ein, wie es dir geht, und kannst daraus eine PDF für deinen Arzttermin erstellen. Die App gibt es für iPhone und Android.
 
@@ -18,13 +18,16 @@ E-Mail: pilzkoma@gmail.com
 ## 2. Was auf deinem Gerät gespeichert wird
 
 - **Tagebuch:** Datum, Tageszeit (Morgens, Mittags, Abends oder Ganztags), Schmerzstärke von 0 bis 10 und deine Notiz, falls du eine schreibst
-- **Zusätzlich beim Thema Kopf, nur wenn du es angibst:** schmerzende Stellen, Dauer, Medikament, Begleitsymptome (Übelkeit, Licht- und Lärmempfindlichkeit, Aura) und ob du deine Periode hattest
+- **Zusätzlich beim Thema Kopf, nur wenn du es angibst:** schmerzende Stellen, Dauer, Begleitsymptome (pulsierender Schmerz, schlimmer bei Bewegung, Übelkeit, Licht- und Lärmempfindlichkeit, Aura) und ob du deine Periode hattest
 - **Beim Thema Mental, nur wenn du es angibst:** wie belastend es war (0 bis 10), Gefühle (zum Beispiel Leere, depressive Stimmung, Selbsthass oder Angst), was dazukam (zum Beispiel schlechter Schlaf, Panikattacke oder Periode) und was geholfen hat
+- **Medikamente, nur wenn du sie angibst:** eine Liste mit Wirkstoff, Dosis, Name auf der Packung und den Themen, bei denen sie zum Antippen erscheinen, sowie in jedem Eintrag, was du genommen hast
 - **Einstellungen:** welche Themen du nutzt, ob die Erinnerung an ist und um wie viel Uhr sie kommt
 
 Schmerzbuch greift nicht auf Apple Health, Health Connect, Fotos, Kontakte, Kamera, Mikrofon oder Standort zu.
 
 ## 3. Sicherungskopien
+
+Für deine gespeicherten Medikamente gilt dasselbe wie für das Tagebuch.
 
 | Gerät | Was passiert mit dem Tagebuch? |
 |---|---|
@@ -63,7 +66,8 @@ Nimmst du an einem Test über TestFlight oder Google Play teil, können dem Anbi
 Deine Einträge bleiben gespeichert, bis du sie löschst:
 
 - **Einzelner Eintrag:** Eintrag antippen, dann „Eintrag löschen“.
-- **Alles:** App löschen. Damit verschwinden auch Tagebuch und Einstellungen von deinem Gerät.
+- **Gespeichertes Medikament:** in den Einstellungen antippen, dann „Medikament löschen“. In vorhandenen Einträgen bleibt es stehen, bis du sie änderst oder löschst.
+- **Alles:** App löschen. Damit verschwinden auch Tagebuch, Medikamente und Einstellungen von deinem Gerät.
 
 In einer vorhandenen Sicherung des iPhones bleibt das Tagebuch, bis die Sicherung überschrieben oder gelöscht wird. PDFs, die du geteilt hast, musst du beim Empfänger löschen lassen.
 

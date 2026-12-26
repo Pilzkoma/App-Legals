@@ -1,6 +1,6 @@
 # Privacy Policy — Schmerzbuch
 
-**Last updated:** December 25, 2026
+**Last updated:** December 26, 2026
 
 Schmerzbuch (formerly CMDiary) is a diary for jaw pain, headaches and mental strain. You record how you are doing and can turn your entries into a PDF for your doctor's appointment. The app is available for iPhone and Android. The German version is the binding one.
 
@@ -18,13 +18,16 @@ Email: pilzkoma@gmail.com
 ## 2. What is stored on your device
 
 - **Diary:** date, time of day (morning, noon, evening or all day), pain level from 0 to 10, and your note if you write one
-- **Also for the head topic, only if you enter it:** painful areas, duration, medication, symptoms (nausea, sensitivity to light and noise, aura) and whether you had your period
+- **Also for the head topic, only if you enter it:** painful areas, duration, symptoms (throbbing pain, worse when moving, nausea, sensitivity to light and noise, aura) and whether you had your period
 - **For the mental topic, only if you enter it:** how much strain there was (0 to 10), feelings (for example emptiness, depressed mood, self-hatred or anxiety), what came along (for example poor sleep, a panic attack or your period) and what helped
+- **Medications, only if you enter them:** a list with active ingredient, dose, name on the package and the topics that offer them, and in each entry what you took
 - **Settings:** which topics you use, whether the reminder is on and at what time it appears
 
 Schmerzbuch does not access Apple Health, Health Connect, photos, contacts, camera, microphone or location.
 
 ## 3. Backups
+
+The same applies to your saved medications as to the diary.
 
 | Device | What happens to the diary? |
 |---|---|
@@ -63,7 +66,8 @@ If you take part in a test through TestFlight or Google Play, the developer may 
 Your entries are kept until you delete them:
 
 - **Single entry:** tap the entry, then “Eintrag löschen” (delete entry).
-- **Everything:** delete the app. This also removes the diary and settings from your device.
+- **Saved medication:** tap it in the settings, then “Medikament löschen” (delete medication). It stays in existing entries until you change or delete them.
+- **Everything:** delete the app. This also removes the diary, medications and settings from your device.
 
 In an existing iPhone backup, the diary remains until the backup is overwritten or deleted. For PDFs you have shared, you need to ask the recipient to delete them.
 
