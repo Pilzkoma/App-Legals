@@ -1,8 +1,13 @@
-# Privacy Policy — ampt
+# Privacy Policy — ampt and ampt Coach
 
-**Last updated:** 23 December 2026
+**Last updated:** 25 December 2026
 
-ampt connects trainers with their clients: the trainer builds workouts and assigns them, you do them with a guided timer, log your weight and nutrition and compete in groups and leaderboards. This policy describes which data the app for iPhone and Android (“the app”) processes, who can see it, where it is stored and what rights you have.
+This policy applies to two apps for iPhone and Android:
+
+- **ampt** is for everyone who trains: you do workouts with a guided timer, log your weight and nutrition and compete in groups and leaderboards.
+- **ampt Coach** is for trainers: they build workouts, assign them to their clients and see the results.
+
+**Both apps use the same account and the same data.** If you sign in to both with the same Apple or Google account, you are the same person. Unless stated otherwise, “the app” means both. This policy describes which data is processed, who can see it, where it is stored and what rights you have.
 
 ## Controller
 Lasse Westphal
@@ -16,7 +21,7 @@ Email: pilzkoma@gmail.com
 - Your **trainer** sees the workouts they assign to you and your results for them and your display name. Measured values that count in leaderboards or challenges are accessible to them even if they come from free tests.
 - You take part in **global leaderboards** only if you agree. Your display name and best values are then visible to all users.
 - The app uses **no tracking**, **no advertising**, **no analytics tools of its own** and **no push notifications**.
-- You can **export** your data in the app and **delete** your account with all its data.
+- You can **export** your data in the app and **delete** your account with all its data. Deletion always covers ampt and ampt Coach together.
 - The app is for people **aged 16 and over**.
 
 ## 2. What data does the app process?
@@ -24,6 +29,7 @@ Email: pilzkoma@gmail.com
 ### 2.1 Account
 - **Sign in with Apple:** Apple passes on a pseudonymous user ID. The app asks Apple for neither your name nor your email address.
 - **Sign in with Google:** Google passes on a user ID, your **email address**, your **name** and the address of your profile picture. Firebase Authentication stores these in your account. The app shows them nowhere and passes them on to no one; your trainer and other users only see your display name.
+- **Testing without signing in** (“Ohne Anmeldung testen”): only in test versions. Firebase assigns a random user ID, without a name or email address. Everything you enter is stored as with a normal account. After signing out you can no longer reach this account, so delete it in the profile first.
 - **Profile:** the display name you choose, whether you are a trainer (and which unlock code you used), your consents (store weight and nutrition; trainer sees weight and nutrition; global leaderboards), the version of the consents you accepted and your registration date.
 
 ### 2.2 Connection to your trainer
@@ -49,7 +55,8 @@ Email: pilzkoma@gmail.com
 - a cache of your data so the app works offline and saved workouts can be sent later
 - your sign-in, so you stay signed in (in the keychain on iPhone)
 - a workout in progress, so you can continue it after an interruption
-- as a trainer: a copy of your invite code
+- in ampt Coach: a copy of your invite code
+- whether you have seen the introduction and turned off the beeps
 - people you blocked in leaderboards (user ID and display name); this list never leaves your device
 
 Storing this on your device is strictly necessary for the features you use (Section 25 (2) no. 2 TDDDG).
@@ -80,7 +87,7 @@ If you disconnect from your trainer, the app also removes you from their groups 
 
 ## 4. Your trainer
 
-Your trainer uses the app to coach you. What they see about you in the app (see Section 3) and how they use it in their coaching is their own responsibility. Please ask them directly about it.
+Your trainer uses ampt Coach to coach you. What they see about you there (see Section 3) and how they use it in their coaching is their own responsibility. Please ask them directly about it.
 
 ## 5. Recipients and storage location
 
@@ -104,21 +111,21 @@ Beyond that we share no personal data and sell no data.
 - **Storage on your device:** Section 25 (2) no. 2 TDDDG
 - **Email requests:** Art. 6 (1) (b) or (f) GDPR
 
-You can withdraw any consent at any time with effect for the future using the switches in your profile:
+You can withdraw any consent at any time with effect for the future using the switches in your profile in ampt. ampt Coach does not have these switches; if you have never used ampt, all three consents are off. You can also withdraw them by email.
 - Turning off **store weight and nutrition** deletes all daily values and targets and ends sharing with your trainer.
 - Turning off **trainer sharing**: your trainer can no longer read your values, immediately.
 - Leaving the **global leaderboards** deletes your entries there.
 
 ## 7. Retention and deletion
 
-- **Your account and all account data** are kept until you delete your account: *Profil → Konto löschen*. This deletes your profile, daily values and targets, results, attempts, assignments, leaderboard entries and trainer connections, removes you from groups and then deletes your Firebase account. If you signed in with Apple, the app on iPhone asks Apple to remove the Sign in with Apple link; if you signed in with Google, it withdraws its access to your Google account.
+- **Your account and all account data** are kept until you delete your account: *Profil → Konto löschen*, in ampt or in ampt Coach. The account is then deleted in both apps. Merely removing one of the apps from your phone does not delete your account. Deleting the account deletes your profile, daily values and targets, results, attempts, assignments, leaderboard entries and trainer connections, removes you from groups and then deletes your Firebase account. If you signed in with Apple, the app on iPhone asks Apple to remove the Sign in with Apple link; if you signed in with Google, it withdraws its access to your Google account.
 - **As a trainer** you additionally delete your exercises, workouts, groups, challenges and the assignments to your clients. Your clients keep their own results. Your pseudonymous user ID stays recorded on the trainer activation code you used, so that nobody can redeem it a second time; without your account, the app can no longer link it to a person.
 - **Local data** is removed when you delete the app. Signing out alone does not clear the cache. On iPhone, the sign-in may stay in the keychain even after you delete the app, so sign out first.
 - **Email requests** are deleted once handled.
 
 ### Deleting your account without the app
 
-If you can't or don't want to open the app, we delete your ampt account on request:
+If you can't or don't want to open the app, we delete your account for ampt and ampt Coach on request:
 
 1. Send an email to **pilzkoma@gmail.com** with the subject **"ampt – delete account"**.
 2. Say which service you sign in with (Apple or Google) and with which email address. If you chose "Hide My Email" with Apple, give your display name in ampt. If you have exported your data before, the user ID (`userId`) in that file also helps us.
@@ -136,8 +143,8 @@ You have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 1
 
 Much of this works directly in the app:
 - **Access and portability:** *Profil → Daten exportieren* creates a JSON file with your data stored in Cloud Firestore. The details Google passes on at sign-in (Section 2.1) are not included; you can get them by email on request.
-- **Rectification:** change your display name in the profile and your daily values under *Körper*.
-- **Withdrawal:** the switches in the profile.
+- **Rectification:** change your display name in the profile and your daily values in ampt under *Körper*.
+- **Withdrawal:** the switches in the profile in ampt.
 - **Erasure:** *Profil → Konto löschen*.
 
 For anything else, an email to pilzkoma@gmail.com is enough.

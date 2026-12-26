@@ -1,8 +1,13 @@
-# Datenschutzerklärung — ampt
+# Datenschutzerklärung — ampt und ampt Coach
 
-**Stand:** 23. Dezember 2026
+**Stand:** 25. Dezember 2026
 
-ampt verbindet Trainerinnen und Trainer mit ihren Kundinnen und Kunden: Der Trainer stellt Workouts zusammen und weist sie zu, du absolvierst sie mit einem geführten Timer, trägst Gewicht und Ernährung ein und misst dich in Gruppen und Ranglisten. Diese Erklärung beschreibt, welche Daten die App für iPhone und Android (im Folgenden „die App“) verarbeitet, wer sie sehen kann, wo sie gespeichert werden und welche Rechte du hast.
+Diese Erklärung gilt für zwei Apps für iPhone und Android:
+
+- **ampt** ist für alle, die trainieren: Du absolvierst Workouts mit einem geführten Timer, trägst Gewicht und Ernährung ein und misst dich in Gruppen und Ranglisten.
+- **ampt Coach** ist für Trainerinnen und Trainer: Sie stellen Workouts zusammen, weisen sie ihren Kundinnen und Kunden zu und sehen deren Ergebnisse.
+
+**Beide Apps nutzen dasselbe Konto und dieselben Daten.** Meldest du dich in beiden mit demselben Apple- oder Google-Konto an, bist du dieselbe Person. Wo nichts anderes steht, meint „die App“ beide. Die Erklärung beschreibt, welche Daten verarbeitet werden, wer sie sehen kann, wo sie gespeichert werden und welche Rechte du hast.
 
 ## Verantwortlich
 Lasse Westphal
@@ -16,7 +21,7 @@ E-Mail: pilzkoma@gmail.com
 - Dein **Trainer** sieht die Workouts, die er dir zuweist, und deine Ergebnisse dazu und deinen Anzeigenamen. Messwerte, die in Ranglisten oder Challenges zählen, sind für ihn auch dann zugänglich, wenn sie aus freien Tests stammen.
 - An **globalen Ranglisten** nimmst du nur teil, wenn du zustimmst. Dann sind dein Anzeigename und deine Bestwerte für alle Nutzer sichtbar.
 - Die App nutzt **kein Tracking**, **keine Werbung**, **keine eigenen Analyse-Tools** und **keine Push-Benachrichtigungen**.
-- Du kannst deine Daten in der App **exportieren** und dein Konto samt aller Daten **löschen**.
+- Du kannst deine Daten in der App **exportieren** und dein Konto samt aller Daten **löschen**. Das Löschen gilt immer für ampt und ampt Coach zusammen.
 - Die App ist für Personen **ab 16 Jahren**.
 
 ## 2. Welche Daten verarbeitet die App?
@@ -24,6 +29,7 @@ E-Mail: pilzkoma@gmail.com
 ### 2.1 Konto
 - **Mit Apple anmelden:** Apple übermittelt eine pseudonyme Nutzerkennung. Die App fragt weder deinen Namen noch deine E-Mail-Adresse bei Apple ab.
 - **Mit Google anmelden:** Google übermittelt eine Nutzerkennung, deine **E-Mail-Adresse**, deinen **Namen** und die Adresse deines Profilbilds. Firebase Authentication speichert diese Angaben in deinem Konto. Die App zeigt sie nirgends an und gibt sie an niemanden weiter; dein Trainer und andere Nutzer sehen nur deinen Anzeigenamen.
+- **Ohne Anmeldung testen:** nur in Testversionen. Firebase vergibt dafür eine zufällige Nutzerkennung, ohne Namen und E-Mail-Adresse. Alles, was du damit einträgst, wird wie bei einem normalen Konto gespeichert. Nach dem Abmelden kommst du nicht mehr an dieses Konto. Lösche es deshalb vorher im Profil.
 - **Profil:** der Anzeigename, den du selbst wählst, ob du Trainer bist (und mit welchem Freischaltcode), deine Einwilligungen (Gewicht und Ernährung speichern; Trainer sieht Gewicht und Ernährung; Teilnahme an globalen Ranglisten), die Version der akzeptierten Einwilligungen und das Registrierungsdatum.
 
 ### 2.2 Verbindung zum Trainer
@@ -49,7 +55,8 @@ E-Mail: pilzkoma@gmail.com
 - ein Zwischenspeicher deiner Daten, damit die App ohne Verbindung funktioniert und gespeicherte Workouts nachgereicht werden können
 - deine Anmeldung, damit du angemeldet bleibst (auf dem iPhone im Schlüsselbund)
 - ein laufendes Workout, damit du es nach einem Abbruch fortsetzen kannst
-- als Trainer: eine Kopie deines Einladungscodes
+- in ampt Coach: eine Kopie deines Einladungscodes
+- ob du die Einführung schon gesehen und die Pieptöne ausgeschaltet hast
 - Personen, die du in Ranglisten blockiert hast (Nutzerkennung und Anzeigename); die Liste verlässt dein Gerät nicht
 
 Diese Speicherung auf deinem Endgerät ist für die von dir genutzten Funktionen unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
@@ -80,7 +87,7 @@ Löst du die Verbindung zu deinem Trainer, trägt dich die App auch aus seinen G
 
 ## 4. Dein Trainer
 
-Dein Trainer nutzt die App, um dich zu betreuen. Was er über die App von dir sieht (siehe Abschnitt 3) und wie er es für sein Training mit dir verwendet, liegt in seiner eigenen Verantwortung. Fragen dazu richtest du am besten direkt an ihn.
+Dein Trainer nutzt ampt Coach, um dich zu betreuen. Was er dort von dir sieht (siehe Abschnitt 3) und wie er es für sein Training mit dir verwendet, liegt in seiner eigenen Verantwortung. Fragen dazu richtest du am besten direkt an ihn.
 
 ## 5. Empfänger und Speicherort
 
@@ -104,21 +111,21 @@ Darüber hinaus geben wir keine personenbezogenen Daten weiter und verkaufen kei
 - **Speicherung auf deinem Gerät:** § 25 Abs. 2 Nr. 2 TDDDG
 - **E-Mail-Anfragen:** Art. 6 Abs. 1 lit. b bzw. f DSGVO
 
-Jede Einwilligung kannst du jederzeit mit Wirkung für die Zukunft über die Schalter im Profil widerrufen:
+Jede Einwilligung kannst du jederzeit mit Wirkung für die Zukunft über die Schalter im Profil von ampt widerrufen. In ampt Coach gibt es diese Schalter nicht; hast du ampt nie genutzt, sind alle drei Einwilligungen aus. Du kannst sie auch per E-Mail widerrufen.
 - **Gewicht und Ernährung speichern** ausschalten löscht alle Tageswerte und Ziele und beendet die Freigabe an deinen Trainer.
 - **Trainer-Freigabe** ausschalten: Dein Trainer kann deine Werte sofort nicht mehr lesen.
 - **Globale Ranglisten** verlassen löscht deine Einträge dort.
 
 ## 7. Speicherdauer und Löschung
 
-- **Konto und alle Kontodaten** bleiben gespeichert, bis du dein Konto löschst: *Profil → Konto löschen*. Dabei werden dein Profil, deine Tageswerte und Ziele, Ergebnisse, Versuche, Zuweisungen, Ranglisten-Einträge und Trainer-Verbindungen gelöscht, du wirst aus Gruppen ausgetragen, danach wird dein Firebase-Konto gelöscht. Bei Anmeldung mit Apple bittet die App Apple auf dem iPhone, die Verknüpfung mit „Mit Apple anmelden“ aufzuheben; bei Anmeldung mit Google entzieht sie sich den Zugriff auf dein Google-Konto.
+- **Konto und alle Kontodaten** bleiben gespeichert, bis du dein Konto löschst: *Profil → Konto löschen*, in ampt oder in ampt Coach. Das Konto ist danach in beiden Apps gelöscht. Nur eine der Apps vom Handy zu entfernen, löscht dein Konto nicht. Beim Löschen des Kontos werden dein Profil, deine Tageswerte und Ziele, Ergebnisse, Versuche, Zuweisungen, Ranglisten-Einträge und Trainer-Verbindungen gelöscht, du wirst aus Gruppen ausgetragen, danach wird dein Firebase-Konto gelöscht. Bei Anmeldung mit Apple bittet die App Apple auf dem iPhone, die Verknüpfung mit „Mit Apple anmelden“ aufzuheben; bei Anmeldung mit Google entzieht sie sich den Zugriff auf dein Google-Konto.
 - **Als Trainer** löschst du dabei zusätzlich deine Übungen, Workouts, Gruppen, Challenges und die Zuweisungen an deine Kunden. Die Ergebnisse deiner Kunden bleiben bei ihnen. Beim verbrauchten Trainer-Freischaltcode bleibt deine pseudonyme Nutzerkennung vermerkt, damit niemand den Code ein zweites Mal einlöst; ohne dein Konto lässt sie sich in der App keiner Person mehr zuordnen.
 - **Lokale Daten** werden beim Löschen der App entfernt. Abmelden allein leert den Zwischenspeicher nicht. Auf dem iPhone kann die Anmeldung im Schlüsselbund erhalten bleiben, auch wenn du die App löschst. Melde dich deshalb vorher ab.
 - **E-Mail-Anfragen** werden nach Abschluss der Bearbeitung gelöscht.
 
 ### Konto löschen ohne die App
 
-Kannst oder willst du die App nicht mehr öffnen, löschen wir dein ampt-Konto auf Anfrage:
+Kannst oder willst du die App nicht mehr öffnen, löschen wir dein Konto für ampt und ampt Coach auf Anfrage:
 
 1. Schreib eine E-Mail an **pilzkoma@gmail.com** mit dem Betreff **„ampt – Konto löschen“**.
 2. Gib an, mit welchem Dienst du dich anmeldest (Apple oder Google) und mit welcher E-Mail-Adresse. Hast du bei Apple „E-Mail-Adresse verbergen“ gewählt, nenne deinen Anzeigenamen in ampt. Hast du deine Daten schon einmal exportiert, hilft uns auch die Nutzerkennung (`userId`) aus der Datei.
@@ -136,8 +143,8 @@ Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art
 
 Vieles davon geht direkt in der App:
 - **Auskunft und Übertragbarkeit:** *Profil → Daten exportieren* erzeugt eine JSON-Datei mit deinen in Cloud Firestore gespeicherten Daten. Die Angaben, die Google bei der Anmeldung übermittelt (Abschnitt 2.1), stehen nicht darin; du bekommst sie auf Anfrage per E-Mail.
-- **Berichtigung:** Anzeigename und Tageswerte im Profil bzw. unter *Körper* ändern.
-- **Widerruf:** die Schalter im Profil.
+- **Berichtigung:** Anzeigename im Profil ändern, Tageswerte in ampt unter *Körper*.
+- **Widerruf:** die Schalter im Profil von ampt.
 - **Löschung:** *Profil → Konto löschen*.
 
 Für alles Weitere genügt eine E-Mail an pilzkoma@gmail.com.
