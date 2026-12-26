@@ -1,6 +1,6 @@
 # Datenschutzerklärung – BuchWelt
 
-**Stand:** 25. Dezember 2026
+**Stand:** 26. Dezember 2026
 
 Diese Datenschutzerklärung beschreibt, welche Daten die App **BuchWelt** (im Folgenden „die App“) verarbeitet, wo sie gespeichert werden und welche Rechte du hast. Sie gilt für iPhone und Android. Die Abschnitte 1 bis 6 beschreiben die iPhone-App; was auf Android anders ist, steht in Abschnitt 7.
 

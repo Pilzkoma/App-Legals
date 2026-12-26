@@ -1,6 +1,6 @@
 # Privacy Policy – BuchWelt
 
-**Last updated:** 25 December 2026
+**Last updated:** 26 December 2026
 
 This policy explains which data the **BuchWelt** app ("the app") processes, where it is stored and what your rights are. It covers iPhone and Android. Sections 1 to 6 describe the iPhone app; section 7 explains what is different on Android. The German version is authoritative.
 
@@ -36,7 +36,7 @@ The app does **not** process location, contacts, health data or advertising iden
 ## 4. Network requests and recipients
 
 ### 4.1 Book databases
-When you scan or type an ISBN, photograph a cover, open "Entdecken" (Discover), request AI recommendations for new books, load a book description without AI or when the app fills in missing genres, it queries:
+When you scan or type an ISBN, look up or add a book series, photograph a cover, open "Entdecken" (Discover), request AI recommendations for new books, load a book description without AI or when the app fills in missing genres, it queries:
 
 | Service | Provider | Data sent |
 |---|---|---|
