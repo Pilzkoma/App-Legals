@@ -1,8 +1,8 @@
 # Privacy Policy — Schmerzbuch
 
-**Last updated:** December 26, 2026
+**Last updated:** December 27, 2026
 
-Schmerzbuch (formerly CMDiary) is a diary for jaw pain, headaches and mental strain. You record how you are doing and can turn your entries into a PDF for your doctor's appointment. The app is available for iPhone and Android. The German version is the binding one.
+Schmerzbuch (formerly CMDiary) is a diary for pain in the jaw, head, back, joints and belly and for mental strain. You record how you are doing and can turn your entries into a PDF for your doctor's appointment. The app is available for iPhone and Android. The German version is the binding one.
 
 ## Controller
 Lasse Westphal
@@ -19,6 +19,9 @@ Email: pilzkoma@gmail.com
 
 - **Diary:** date, time of day (morning, noon, evening or all day), pain level from 0 to 10, and your note if you write one
 - **Also for the head topic, only if you enter it:** painful areas, duration, symptoms (throbbing pain, worse when moving, nausea, sensitivity to light and noise, aura) and whether you had your period
+- **Also for the back and neck topic, only if you enter it:** painful areas, duration and symptoms (pain radiating into the arm or leg, tingling, numbness, worse when sitting, lying down or moving)
+- **Also for the joints topic, only if you enter it:** painful joints, duration and symptoms (morning stiffness of up to or over 30 minutes, swollen, warm, red, worse when moving)
+- **Also for the belly topic, only if you enter it:** painful areas, duration, symptoms (cramping, nausea, vomiting, bloating, diarrhea, constipation, after eating) and whether you had your period
 - **For the mental topic, only if you enter it:** how much strain there was (0 to 10), feelings (for example emptiness, depressed mood, self-hatred or anxiety), what came along (for example poor sleep, a panic attack or your period) and what helped
 - **Medications, only if you enter them:** a list with active ingredient, dose, name on the package and the topics that offer them, and in each entry what you took
 - **Settings:** which topics you use, whether the reminder is on and at what time it appears

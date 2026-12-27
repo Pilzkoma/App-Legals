@@ -1,8 +1,8 @@
 # Datenschutzerklärung — Schmerzbuch
 
-**Stand:** 26. Dezember 2026
+**Stand:** 27. Dezember 2026
 
-Schmerzbuch (früher CMDiary) ist ein Tagebuch für Schmerzen an Kiefer und Kopf und für psychische Belastung. Du trägst ein, wie es dir geht, und kannst daraus eine PDF für deinen Arzttermin erstellen. Die App gibt es für iPhone und Android.
+Schmerzbuch (früher CMDiary) ist ein Tagebuch für Schmerzen an Kiefer, Kopf, Rücken, Gelenken und Bauch und für psychische Belastung. Du trägst ein, wie es dir geht, und kannst daraus eine PDF für deinen Arzttermin erstellen. Die App gibt es für iPhone und Android.
 
 ## Verantwortlich
 Lasse Westphal
@@ -19,6 +19,9 @@ E-Mail: pilzkoma@gmail.com
 
 - **Tagebuch:** Datum, Tageszeit (Morgens, Mittags, Abends oder Ganztags), Schmerzstärke von 0 bis 10 und deine Notiz, falls du eine schreibst
 - **Zusätzlich beim Thema Kopf, nur wenn du es angibst:** schmerzende Stellen, Dauer, Begleitsymptome (pulsierender Schmerz, schlimmer bei Bewegung, Übelkeit, Licht- und Lärmempfindlichkeit, Aura) und ob du deine Periode hattest
+- **Zusätzlich beim Thema Rücken & Nacken, nur wenn du es angibst:** schmerzende Stellen, Dauer und Begleitsymptome (Ausstrahlen in Arm oder Bein, Kribbeln, Taubheit, schlimmer im Sitzen, im Liegen oder bei Bewegung)
+- **Zusätzlich beim Thema Gelenke, nur wenn du es angibst:** schmerzende Gelenke, Dauer und Begleitsymptome (Morgensteifigkeit bis oder über 30 Minuten, geschwollen, warm, gerötet, schlimmer bei Bewegung)
+- **Zusätzlich beim Thema Bauch & Unterleib, nur wenn du es angibst:** schmerzende Stellen, Dauer, Begleitsymptome (krampfartig, Übelkeit, Erbrechen, Blähungen, Durchfall, Verstopfung, nach dem Essen) und ob du deine Periode hattest
 - **Beim Thema Mental, nur wenn du es angibst:** wie belastend es war (0 bis 10), Gefühle (zum Beispiel Leere, depressive Stimmung, Selbsthass oder Angst), was dazukam (zum Beispiel schlechter Schlaf, Panikattacke oder Periode) und was geholfen hat
 - **Medikamente, nur wenn du sie angibst:** eine Liste mit Wirkstoff, Dosis, Name auf der Packung und den Themen, bei denen sie zum Antippen erscheinen, sowie in jedem Eintrag, was du genommen hast
 - **Einstellungen:** welche Themen du nutzt, ob die Erinnerung an ist und um wie viel Uhr sie kommt
