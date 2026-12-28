@@ -1,6 +1,6 @@
 # Privacy Policy — Schmerzbuch
 
-**Last updated:** December 27, 2026
+**Last updated:** December 28, 2026
 
 Schmerzbuch (formerly CMDiary) is a diary for pain in the jaw, head, back, joints and belly and for mental strain. You record how you are doing and can turn your entries into a PDF for your doctor's appointment. The app is available for iPhone and Android. The German version is the binding one.
 
@@ -23,14 +23,26 @@ Email: pilzkoma@gmail.com
 - **Also for the joints topic, only if you enter it:** painful joints, duration and symptoms (morning stiffness of up to or over 30 minutes, swollen, warm, red, worse when moving)
 - **Also for the belly topic, only if you enter it:** painful areas, duration, symptoms (cramping, nausea, vomiting, bloating, diarrhea, constipation, after eating) and whether you had your period
 - **For the mental topic, only if you enter it:** how much strain there was (0 to 10), feelings (for example emptiness, depressed mood, self-hatred or anxiety), what came along (for example poor sleep, a panic attack or your period) and what helped
-- **Medications, only if you enter them:** a list with active ingredient, dose, name on the package and the topics that offer them, and in each entry what you took
-- **Settings:** which topics you use, whether the reminder is on and at what time it appears
+- **For all topics, only if you enter it:** possible triggers (for example stress, too little sleep or crying)
+- **Your own buttons, only if you add or change some:** the words you enter for them and which suggested buttons you deleted
+- **Medication plan, only if you create one:** active ingredient, dose, name on the package, the topics that offer the medication, and times and amounts for reminders
+- **Medications in entries, only if you enter them:** what you took
+- **Settings:** which topics you use, whether the daily reminder to make an entry is on and at what time it appears
 
-Schmerzbuch does not access Apple Health, Health Connect, photos, contacts, camera, microphone or location.
+Schmerzbuch does not access Apple Health, Health Connect, contacts, microphone or location. The app uses the camera and photos only when you scan a medication plan.
+
+### Scanning a medication plan
+
+You can photograph your medication plan or choose a photo of it. This is optional, you can also enter medications by hand.
+
+- **Only on your device:** the app reads the code and the text in the photo directly on your device. The photo is not sent to the developer, Apple or Google. On Android, a Google library built into the app (ML Kit) reads the plan. The app has no internet permission there.
+- **What the app keeps:** active ingredient, dose, name, times and amounts, and only for the medications you confirm. It does not store your name, date of birth or other personal details printed on the plan.
+- **The photo:** the app does not store it permanently. On Android, a newly taken photo is briefly kept in the app's cache and deleted after reading. A photo you choose from your library stays there unchanged.
+- **Access:** on iPhone, the app asks for permission to use the camera before you take the first photo. On Android, it opens your phone's camera app. If you choose a photo, the app sees only that one.
 
 ## 3. Backups
 
-The same applies to your saved medications as to the diary.
+The same applies to your medication plan and your own buttons as to the diary.
 
 | Device | What happens to the diary? |
 |---|---|
@@ -51,9 +63,14 @@ On Android, the app places the PDF in its cache for sharing. Once it is older th
 
 **Help in the mental topic:** the app always shows the numbers of the German crisis line TelefonSeelsorge and the emergency services there, whatever you enter. Tapping a number opens your phone app. “Chat und Mail” opens the TelefonSeelsorge website in your browser, where its own privacy policy applies. Nothing from your diary is transmitted, and the app does not store whether you use the help.
 
-## 5. Reminder
+## 5. Reminders
 
-If you turn on the daily reminder, the app asks for permission to send notifications. Your device schedules the reminder itself, without a server. It contains nothing from your diary but does show the name of the app. You can turn it off at any time in the app or in the device settings.
+The app asks for permission to send notifications when you set up a reminder. Your device schedules all reminders itself, without a server.
+
+- **To make an entry:** this notification contains nothing from your diary but does show the name of the app.
+- **To take medication:** if you enter times for a medication, the notification names **the medication and the amount**. Depending on your device settings, others may be able to read this on the lock screen. You can hide the preview in the device settings. The app does not ask or store whether you took a medication after the reminder.
+
+You can turn reminders off at any time in the app or in the device settings. A medication reminder ends when you remove its times or delete the medication.
 
 ## 6. App Store, TestFlight and Google Play
 

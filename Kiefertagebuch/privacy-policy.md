@@ -1,6 +1,6 @@
 # Datenschutzerklärung — Schmerzbuch
 
-**Stand:** 27. Dezember 2026
+**Stand:** 28. Dezember 2026
 
 Schmerzbuch (früher CMDiary) ist ein Tagebuch für Schmerzen an Kiefer, Kopf, Rücken, Gelenken und Bauch und für psychische Belastung. Du trägst ein, wie es dir geht, und kannst daraus eine PDF für deinen Arzttermin erstellen. Die App gibt es für iPhone und Android.
 
@@ -23,14 +23,26 @@ E-Mail: pilzkoma@gmail.com
 - **Zusätzlich beim Thema Gelenke, nur wenn du es angibst:** schmerzende Gelenke, Dauer und Begleitsymptome (Morgensteifigkeit bis oder über 30 Minuten, geschwollen, warm, gerötet, schlimmer bei Bewegung)
 - **Zusätzlich beim Thema Bauch & Unterleib, nur wenn du es angibst:** schmerzende Stellen, Dauer, Begleitsymptome (krampfartig, Übelkeit, Erbrechen, Blähungen, Durchfall, Verstopfung, nach dem Essen) und ob du deine Periode hattest
 - **Beim Thema Mental, nur wenn du es angibst:** wie belastend es war (0 bis 10), Gefühle (zum Beispiel Leere, depressive Stimmung, Selbsthass oder Angst), was dazukam (zum Beispiel schlechter Schlaf, Panikattacke oder Periode) und was geholfen hat
-- **Medikamente, nur wenn du sie angibst:** eine Liste mit Wirkstoff, Dosis, Name auf der Packung und den Themen, bei denen sie zum Antippen erscheinen, sowie in jedem Eintrag, was du genommen hast
-- **Einstellungen:** welche Themen du nutzt, ob die Erinnerung an ist und um wie viel Uhr sie kommt
+- **Bei allen Themen, nur wenn du es angibst:** mögliche Auslöser (zum Beispiel Stress, zu wenig Schlaf oder Weinen)
+- **Eigene Knöpfe, nur wenn du welche anlegst oder änderst:** die Wörter, die du dafür einträgst, und welche vorgeschlagenen Knöpfe du gelöscht hast
+- **Medikamentenplan, nur wenn du ihn anlegst:** Wirkstoff, Dosis, Name auf der Packung, die Themen, bei denen das Medikament zum Antippen erscheint, sowie Uhrzeiten und Mengen für Erinnerungen
+- **Medikamente in Einträgen, nur wenn du sie angibst:** was du genommen hast
+- **Einstellungen:** welche Themen du nutzt, ob die tägliche Erinnerung ans Eintragen an ist und um wie viel Uhr sie kommt
 
-Schmerzbuch greift nicht auf Apple Health, Health Connect, Fotos, Kontakte, Kamera, Mikrofon oder Standort zu.
+Schmerzbuch greift nicht auf Apple Health, Health Connect, Kontakte, Mikrofon oder Standort zu. Kamera und Fotos nutzt die App nur, wenn du einen Medikamentenplan einliest.
+
+### Medikamentenplan einlesen
+
+Du kannst deinen Medikamentenplan fotografieren oder ein Foto davon auswählen. Das ist freiwillig, du kannst Medikamente auch von Hand eintragen.
+
+- **Nur auf deinem Gerät:** Die App liest den Code und den Text auf dem Foto direkt auf deinem Gerät. Das Foto wird nicht an den Anbieter, an Apple oder an Google gesendet. Auf Android liest eine in die App eingebaute Bibliothek von Google (ML Kit) den Plan. Die App hat dort keine Berechtigung für das Internet.
+- **Was die App übernimmt:** Wirkstoff, Dosis, Name, Uhrzeiten und Mengen, und nur bei den Medikamenten, die du bestätigst. Name, Geburtsdatum und andere Angaben zu deiner Person, die auf dem Plan stehen, speichert sie nicht.
+- **Das Foto:** Die App speichert es nicht dauerhaft. Auf Android liegt ein neu aufgenommenes Foto kurz im Zwischenspeicher der App und wird nach dem Lesen gelöscht. Ein Foto, das du aus deinen Fotos auswählst, bleibt dort unverändert.
+- **Zugriff:** Auf dem iPhone fragt die App vor dem ersten Fotografieren nach der Erlaubnis für die Kamera. Auf Android öffnet sie die Kamera-App deines Handys. Wählst du ein Foto aus, sieht die App nur dieses eine.
 
 ## 3. Sicherungskopien
 
-Für deine gespeicherten Medikamente gilt dasselbe wie für das Tagebuch.
+Für deinen Medikamentenplan und deine eigenen Knöpfe gilt dasselbe wie für das Tagebuch.
 
 | Gerät | Was passiert mit dem Tagebuch? |
 |---|---|
@@ -51,9 +63,14 @@ Auf Android legt die App die PDF zum Teilen in ihren Zwischenspeicher. Ist sie �
 
 **Hilfe beim Thema Mental:** Die App zeigt dort immer die Nummern der Telefonseelsorge und des Notrufs, egal was du einträgst. Tippst du eine Nummer an, öffnet sich deine Telefon-App. „Chat und Mail“ öffnet die Webseite der Telefonseelsorge im Browser. Dafür gilt deren Datenschutzerklärung. Aus deinem Tagebuch wird dabei nichts übertragen, und die App speichert nicht, ob du die Hilfe nutzt.
 
-## 5. Erinnerung
+## 5. Erinnerungen
 
-Wenn du die tägliche Erinnerung einschaltest, fragt die App nach der Erlaubnis für Mitteilungen. Die Erinnerung plant dein Gerät selbst, ohne Server. Sie enthält keine Angaben aus deinem Tagebuch, zeigt aber den Namen der App. Du kannst sie jederzeit in der App oder in den Geräteeinstellungen abschalten.
+Die App fragt nach der Erlaubnis für Mitteilungen, wenn du eine Erinnerung einrichtest. Alle Erinnerungen plant dein Gerät selbst, ohne Server.
+
+- **Ans Eintragen:** Diese Mitteilung enthält keine Angaben aus deinem Tagebuch, zeigt aber den Namen der App.
+- **An Medikamente:** Gibst du bei einem Medikament Uhrzeiten an, nennt die Mitteilung **das Medikament und die Menge**. Je nach Einstellung deines Geräts können andere das auf dem Sperrbildschirm lesen. In den Geräteeinstellungen kannst du die Vorschau ausblenden. Ob du ein Medikament nach der Erinnerung genommen hast, fragt und speichert die App nicht.
+
+Du kannst Erinnerungen jederzeit in der App oder in den Geräteeinstellungen abschalten. Die an ein Medikament endet, wenn du seine Uhrzeiten entfernst oder es löschst.
 
 ## 6. App Store, TestFlight und Google Play
 
