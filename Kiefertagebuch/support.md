@@ -35,8 +35,20 @@ Ja. Tippe im Kalender auf den Tag und dann auf „Eintragen“ oder auf den vorh
 **Warum ist nachts noch der Vortag ausgewählt?**
 Bis 4 Uhr geht die App davon aus, dass du noch den Abend davor einträgst. Du kannst jeden anderen Tag antippen.
 
+**Kann ich eigene Knöpfe anlegen?**
+Ja. Tippe zum Beispiel bei „Auslöser“ oder „Kam dazu“ auf „+ Eigenes“. Halte einen Knopf gedrückt, dann wackeln alle: Antippen ändert einen Knopf, das Minus löscht ihn. Mit „Fertig“ hörst du auf. Gelöschte Vorschläge holst du über „+ Eigenes“ zurück. Frühere Einträge bleiben, wie sie sind.
+
+**Wie lese ich meinen Medikamentenplan ein?**
+Tippe oben rechts auf das Zahnrad und unter „Medikamentenplan“ auf „Plan einlesen“. Fotografier den ganzen Plan gerade von oben bei gutem Licht oder wähle ein Foto aus. Am besten klappt es mit dem Medikationsplan aus der Arztpraxis oder Apotheke, dem mit dem quadratischen Code. **Vergleiche danach alles mit deinem Plan**, denn beim Lesen können Fehler passieren. Angelegt wird nur, was du abhakst.
+
+**Warum fehlt beim Einlesen eine Uhrzeit oder Dosis?**
+Ist sich die App nicht sicher, lässt sie das Feld leer und schreibt einen Hinweis dazu. Medikamente, die du nur bei Bedarf oder einmal pro Woche nimmst, bekommen keine Uhrzeit, weil die App täglich erinnert. Fehlendes trägst du von Hand ein.
+
+**Wie erinnert mich die App an Medikamente?**
+Trag beim Medikament unter „Täglich erinnern um“ eine oder mehrere Uhrzeiten ein. Du bekommst dann jeden Tag eine Mitteilung mit Medikament und Menge. Verlass dich bei wichtigen Medikamenten nicht allein darauf: Eine Mitteilung kann bei stummem Handy untergehen oder zu spät kommen. Wie du ein Medikament nimmst, besprichst du mit deiner Arztpraxis oder Apotheke.
+
 **Die Erinnerung kommt nicht.**
-Prüfe in den Geräteeinstellungen, ob Mitteilungen für Schmerzbuch erlaubt sind. Hast du an dem Tag schon bei jedem Thema etwas eingetragen, bleibt die Erinnerung aus. Auf dem iPhone plant die App 60 Tage im Voraus. Öffnest du sie so lange nicht, hört die Erinnerung auf. Auf Android kann sie einige Minuten später kommen.
+Prüfe in den Geräteeinstellungen, ob Mitteilungen für Schmerzbuch erlaubt sind. Die Erinnerung ans Eintragen bleibt aus, wenn du an dem Tag schon bei jedem Thema etwas eingetragen hast. Auf dem iPhone plant die App sie bis zu 60 Tage im Voraus, mit Medikamentenplan etwas weniger. Öffnest du die App so lange nicht, hört sie auf. Auf Android können Erinnerungen einige Minuten später kommen, im Ruhezustand auch bis zu etwa einer Stunde.
 
 **Wie bekomme ich die PDF für den Arzttermin?**
 Tippe oben rechts auf das Zahnrad und dann auf „PDF teilen“. Wähle 30 Tage, 90 Tage oder Alles und die Themen und tippe noch einmal auf „PDF teilen“. „Mental“ ist nur dabei, wenn du es einschaltest.
@@ -61,6 +73,8 @@ Schmerzbuch is a diary, not a medical device. It does not make diagnoses and doe
 
 - **PDF:** tap the gear icon, then “PDF teilen” (share PDF), choose a period and the topics and tap “PDF teilen” again.
 - **Mental:** a diary of feelings, strain and what helped. If you need someone to talk to in Germany, call 116 123 (free, anonymous, around the clock). In an emergency call 112.
+- **Medication plan:** tap the gear icon, then “Plan einlesen” (scan plan) to photograph your plan or choose a photo. Compare everything with your plan, because reading can go wrong. Only what you tick is added. With times entered, the app sends a daily notification. Do not rely on it alone for important medication.
+- **Your own buttons:** tap “+ Eigenes” in an entry. Hold a button to change or delete it.
 - **New phone:** on iPhone, the diary is part of your device backup. On Android, it is not in Google's cloud backup. Transfer your data directly from the old phone to the new one.
 - **Delete:** tap an entry and choose “Eintrag löschen”, or delete the app to remove everything.
 
