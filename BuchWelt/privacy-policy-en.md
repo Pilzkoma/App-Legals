@@ -1,6 +1,6 @@
 # Privacy Policy – BuchWelt
 
-**Last updated:** 26 December 2026
+**Last updated:** 30 December 2026
 
 This policy explains which data the **BuchWelt** app ("the app") processes, where it is stored and what your rights are. It covers iPhone and Android. Sections 1 to 6 describe the iPhone app; section 7 explains what is different on Android. The German version is authoritative.
 
@@ -14,14 +14,14 @@ Email: pilzkoma@gmail.com
 - No account, no login, no BuchWelt server.
 - Your library is stored on your iPhone and in your private iCloud. The developer has no access to it.
 - No tracking, no ads, no analytics tools. The iPhone app contains no third-party SDKs; the Android app uses Google ML Kit for scanning (see section 7).
-- To find books, the app queries public book databases (Google Books, German National Library, lobid.org, Open Library).
+- To find books, the app queries public book databases (Google Books, German National Library, French National Library, lobid.org, Open Library).
 - By default, AI features run with Apple Intelligence on your device. Data only goes to an AI provider if you add your own API key and agree.
 
 ## 2. Data the app processes
 
 - **Library:** title, author, ISBN, cover link, description, page count, reading status, current page, rating, genres, language, dates added and finished
 - **Wishlist:** title, author, ISBN, cover link, description, page count, language
-- **Settings:** reminder interval, preferred book language, selected AI provider
+- **Settings:** reminder interval, preferred book language, selected AI provider, color theme and background picture of the library. If you choose a photo of your own, a downscaled copy stays on this iPhone only.
 - **Your own AI key (optional):** stored only in this iPhone's Keychain. It is not synced via iCloud and never sent to the developer.
 - **Camera:** the scanner analyses the live image on the device to read barcodes and ISBNs. No photos are stored. A cover photo is only taken when you press the shutter.
 
@@ -43,9 +43,10 @@ When you scan or type an ISBN, look up or add a book series, photograph a cover,
 | Google Books API | Google LLC, USA | ISBN or search term (title, author, genre, text recognised on the cover), language filter |
 | Catalogue of the German National Library | Deutsche Nationalbibliothek, Frankfurt am Main and Leipzig, Germany | ISBN, title of the book or series, surname of the author |
 | lobid.org | hbz (North Rhine-Westphalian Library Service Centre), Cologne, Germany | ISBN |
-| Open Library | Internet Archive, USA | ISBN |
+| Catalogue of the French National Library | Bibliothèque nationale de France, Paris, France | ISBN, title of the book or series, surname of the author |
+| Open Library | Internet Archive, USA | ISBN, title of the series |
 
-The German National Library is only asked when you scan or search for a book series.
+The German National Library is only asked when you scan or search for a book series. The French National Library is asked for books with a French ISBN and when you search for a series by name. lobid.org and Open Library are asked when the sources before them have no result or lack details such as author or cover, Open Library also for English series and when you search for a series by name.
 
 Your **IP address** and a generic app identifier (user agent, bundle ID) are transmitted for technical reasons. Cover images are loaded directly from these services (mostly `books.google.com`), which also transmits your IP address. No names, accounts or device IDs are sent, and your library is never sent as a whole.
 
