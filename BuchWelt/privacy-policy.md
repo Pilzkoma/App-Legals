@@ -25,7 +25,8 @@ Die App verarbeitet nur Daten, die du selbst eingibst oder scannst:
 - **Wunschliste:** Titel, Autor, ISBN, Cover-Link, Beschreibung, Seitenzahl, Sprache
 - **Einstellungen:** Erinnerungs-Intervall, bevorzugte Buchsprache, gewählter KI-Anbieter, Farbthema und Hintergrundbild der Bibliothek. Wählst du dafür ein eigenes Foto, bleibt eine verkleinerte Kopie nur auf diesem iPhone.
 - **Eigener KI-Schlüssel (optional):** liegt nur im Schlüsselbund (Keychain) dieses iPhones. Er wird nicht über iCloud synchronisiert und nie an den Anbieter der App übermittelt.
-- **Kamerabild:** Der Scanner wertet das Live-Bild auf dem Gerät aus, um Barcodes und ISBN zu erkennen. Fotos werden nicht gespeichert. Ein Cover-Foto entsteht nur, wenn du den Auslöser drückst (siehe 4.2 und 4.3).
+- **Kamerabild:** Der Scanner wertet das Live-Bild auf dem Gerät aus, um Barcodes und ISBN zu erkennen. Diese Bilder werden nicht gespeichert. Ein Cover-Foto entsteht nur, wenn du den Auslöser drückst (siehe 4.2 und 4.3).
+- **Eigenes Cover (optional):** Scannst du im Buchdetail das Cover deines Buchs oder wählst ein Foto dafür aus, speichert die App eine verkleinerte Kopie bei diesem Buch. Sie wird wie die übrige Bibliothek über deine private iCloud synchronisiert und an niemanden sonst übertragen. Du kannst sie dort jederzeit entfernen.
 
 Die App verarbeitet **keine Standortdaten**, **keine Kontakte**, **keine Gesundheitsdaten** und **keine Werbe-IDs**.
 
@@ -43,7 +44,7 @@ Erinnerungen sind lokale Mitteilungen, die das iPhone selbst plant. Dafür werde
 ## 4. Netzwerk-Aufrufe und Empfänger
 
 ### 4.1 Buchdatenbanken
-Wenn du ein Buch scannst, eine ISBN eintippst, eine Buchreihe suchst oder hinzufügst, ein Cover fotografierst, „Entdecken“ öffnest, KI-Empfehlungen für neue Bücher holst, ohne KI eine Buchbeschreibung lädst oder die App fehlende Genres ergänzt, fragt sie diese Dienste ab:
+Wenn du ein Buch scannst, eine ISBN eintippst, eine Buchreihe suchst oder hinzufügst, ein Cover fotografierst, „Entdecken“ öffnest, KI-Empfehlungen für neue Bücher holst, ohne KI eine Buchbeschreibung lädst oder die App fehlende Genres oder Cover ergänzt, fragt sie diese Dienste ab:
 
 | Dienst | Anbieter | Übermittelt |
 |---|---|---|
@@ -51,15 +52,15 @@ Wenn du ein Buch scannst, eine ISBN eintippst, eine Buchreihe suchst oder hinzuf
 | Katalog der Deutschen Nationalbibliothek | Deutsche Nationalbibliothek, Frankfurt am Main und Leipzig | ISBN, Titel des Buchs oder der Reihe, Nachname des Autors |
 | lobid.org | Hochschulbibliothekszentrum NRW (hbz), Köln | ISBN |
 | Katalog der Bibliothèque nationale de France | Bibliothèque nationale de France, Paris | ISBN, Titel des Buchs oder der Reihe, Nachname des Autors |
-| Open Library | Internet Archive, USA | ISBN, Titel der Reihe |
+| Open Library | Internet Archive, USA | ISBN, Titel des Buchs oder der Reihe |
 
-Die Deutsche Nationalbibliothek wird nur gefragt, wenn du eine Buchreihe scannst oder suchst. Die Bibliothèque nationale de France wird bei Büchern mit französischer ISBN gefragt und wenn du eine Reihe nach Namen suchst. lobid.org und Open Library werden gefragt, wenn die Quellen davor kein Ergebnis liefern oder Angaben wie Autor oder Cover fehlen, Open Library außerdem bei englischen Reihen und wenn du eine Reihe nach Namen suchst.
+Die Deutsche Nationalbibliothek wird nur gefragt, wenn du eine Buchreihe scannst oder suchst. Die Bibliothèque nationale de France wird bei Büchern mit französischer ISBN gefragt und wenn du eine Reihe nach Namen suchst. lobid.org und Open Library werden gefragt, wenn die Quellen davor kein Ergebnis liefern oder Angaben wie Autor oder Cover fehlen, Open Library außerdem bei englischen Reihen und wenn du eine Reihe nach Namen suchst. Hat ein Buch kein Cover, sucht die App bei Google Books, Open Library und bei französischer ISBN auch bei der Bibliothèque nationale de France danach, höchstens einmal pro Woche automatisch beim Start.
 
 Technisch bedingt werden dabei deine **IP-Adresse** und eine allgemeine App-Kennung (User-Agent, Bundle-ID) übertragen. Cover-Bilder lädt die App direkt von den Servern dieser Dienste (meist `books.google.com`). Auch dabei wird deine IP-Adresse übertragen. Namen, Konten oder Geräte-IDs werden nicht gesendet, und deine Bibliothek wird nie als Ganzes übertragen.
 
 Rechtsgrundlagen:
 - Von dir ausgelöste Suchen: Art. 6 Abs. 1 lit. b DSGVO.
-- Automatische Ergänzung von Genres: Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt in vollständigen Buchdaten für Statistik und Empfehlungen.
+- Automatische Ergänzung von Genres und Covern: Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt in vollständigen Buchdaten für Bibliothek, Statistik und Empfehlungen.
 
 Übermittlung in die USA:
 - **Google:** gestützt auf das EU-US Data Privacy Framework, unter dem Google zertifiziert ist.
