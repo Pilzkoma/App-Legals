@@ -1,6 +1,6 @@
 # Datenschutzerklärung – BuchWelt
 
-**Stand:** 30. Dezember 2026
+**Stand:** 31. Dezember 2026
 
 Diese Datenschutzerklärung beschreibt, welche Daten die App **BuchWelt** (im Folgenden „die App“) verarbeitet, wo sie gespeichert werden und welche Rechte du hast. Sie gilt für iPhone und Android. Die Abschnitte 1 bis 6 beschreiben die iPhone-App; was auf Android anders ist, steht in Abschnitt 7.
 
@@ -54,17 +54,18 @@ Wenn du ein Buch scannst, eine ISBN eintippst, eine Buchreihe suchst oder hinzuf
 | Katalog der Bibliothèque nationale de France | Bibliothèque nationale de France, Paris | ISBN, Titel des Buchs oder der Reihe, Nachname des Autors |
 | Open Library | Internet Archive, USA | ISBN, Titel des Buchs oder der Reihe |
 
-Die Deutsche Nationalbibliothek wird nur gefragt, wenn du eine Buchreihe scannst oder suchst. Die Bibliothèque nationale de France wird bei Büchern mit französischer ISBN gefragt und wenn du eine Reihe nach Namen suchst. lobid.org und Open Library werden gefragt, wenn die Quellen davor kein Ergebnis liefern oder Angaben wie Autor oder Cover fehlen, Open Library außerdem bei englischen Reihen und wenn du eine Reihe nach Namen suchst. Hat ein Buch kein Cover, sucht die App bei Google Books, Open Library und bei französischer ISBN auch bei der Bibliothèque nationale de France danach, höchstens einmal pro Woche automatisch beim Start.
+Die Deutsche Nationalbibliothek wird nur gefragt, wenn du eine Buchreihe scannst oder suchst. Die Bibliothèque nationale de France wird bei Büchern mit französischer ISBN gefragt und wenn du eine Reihe nach Namen suchst. lobid.org und Open Library werden gefragt, wenn die Quellen davor kein Ergebnis liefern oder Angaben wie Autor oder Cover fehlen, Open Library außerdem bei englischen Reihen und wenn du eine Reihe nach Namen suchst. Hat ein neues Buch kein Cover, sucht die App bei Google Books und bei französischer ISBN auch bei der Bibliothèque nationale de France danach. Nur wenn du in den Einstellungen „Fehlende Cover automatisch suchen“ einschaltest, sucht sie auch bei Open Library und nach anderen Auflagen, dann außerdem höchstens einmal pro Woche beim Start. Der Schalter ist anfangs aus.
 
 Technisch bedingt werden dabei deine **IP-Adresse** und eine allgemeine App-Kennung (User-Agent, Bundle-ID) übertragen. Cover-Bilder lädt die App direkt von den Servern dieser Dienste (meist `books.google.com`). Auch dabei wird deine IP-Adresse übertragen. Namen, Konten oder Geräte-IDs werden nicht gesendet, und deine Bibliothek wird nie als Ganzes übertragen.
 
 Rechtsgrundlagen:
 - Von dir ausgelöste Suchen: Art. 6 Abs. 1 lit. b DSGVO.
 - Automatische Ergänzung von Genres und Covern: Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt in vollständigen Buchdaten für Bibliothek, Statistik und Empfehlungen.
+- Automatische Cover-Suche bei Open Library: deine Einwilligung über den Schalter (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit widerrufen, indem du ihn ausschaltest.
 
 Übermittlung in die USA:
 - **Google:** gestützt auf das EU-US Data Privacy Framework, unter dem Google zertifiziert ist.
-- **Open Library:** im Einzelfall zur Durchführung der von dir angefragten Suche (Art. 49 Abs. 1 lit. b DSGVO).
+- **Open Library:** im Einzelfall zur Durchführung der von dir angefragten Suche (Art. 49 Abs. 1 lit. b DSGVO), bei der automatischen Cover-Suche mit deiner Einwilligung (Art. 49 Abs. 1 lit. a DSGVO). In den USA besteht dafür kein dem EU-Recht gleichwertiger Schutz; US-Behörden könnten auf übertragene Daten zugreifen.
 
 Datenschutzbestimmungen der Anbieter:
 - Google: https://policies.google.com/privacy

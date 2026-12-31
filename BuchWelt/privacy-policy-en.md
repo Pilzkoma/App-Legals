@@ -1,6 +1,6 @@
 # Privacy Policy – BuchWelt
 
-**Last updated:** 30 December 2026
+**Last updated:** 31 December 2026
 
 This policy explains which data the **BuchWelt** app ("the app") processes, where it is stored and what your rights are. It covers iPhone and Android. Sections 1 to 6 describe the iPhone app; section 7 explains what is different on Android. The German version is authoritative.
 
@@ -47,17 +47,18 @@ When you scan or type an ISBN, look up or add a book series, photograph a cover,
 | Catalogue of the French National Library | Bibliothèque nationale de France, Paris, France | ISBN, title of the book or series, surname of the author |
 | Open Library | Internet Archive, USA | ISBN, title of the book or series |
 
-The German National Library is only asked when you scan or search for a book series. The French National Library is asked for books with a French ISBN and when you search for a series by name. lobid.org and Open Library are asked when the sources before them have no result or lack details such as author or cover, Open Library also for English series and when you search for a series by name. If a book has no cover, the app looks for one at Google Books, Open Library and, for a French ISBN, the French National Library, automatically at most once a week at launch.
+The German National Library is only asked when you scan or search for a book series. The French National Library is asked for books with a French ISBN and when you search for a series by name. lobid.org and Open Library are asked when the sources before them have no result or lack details such as author or cover, Open Library also for English series and when you search for a series by name. If a new book has no cover, the app looks for one at Google Books and, for a French ISBN, the French National Library. Only if you switch on "Fehlende Cover automatisch suchen" (search missing covers automatically) in Settings, it also asks Open Library and looks for other editions, and then repeats this at most once a week at launch. The switch is off at first.
 
 Your **IP address** and a generic app identifier (user agent, bundle ID) are transmitted for technical reasons. Cover images are loaded directly from these services (mostly `books.google.com`), which also transmits your IP address. No names, accounts or device IDs are sent, and your library is never sent as a whole.
 
 Legal basis:
 - Searches you start: Art. 6(1)(b) GDPR.
 - Automatic genre and cover enrichment: Art. 6(1)(f) GDPR, for complete book data used in the library, statistics and recommendations.
+- Automatic cover search at Open Library: your consent through the switch (Art. 6(1)(a) GDPR). You can withdraw it at any time by switching it off.
 
 Transfers to the USA:
 - **Google:** under the EU-US Data Privacy Framework, under which Google is certified.
-- **Open Library:** case by case, to carry out the search you requested (Art. 49(1)(b) GDPR).
+- **Open Library:** case by case, to carry out the search you requested (Art. 49(1)(b) GDPR), and for the automatic cover search with your consent (Art. 49(1)(a) GDPR). The USA does not offer protection equivalent to EU law for this; US authorities could access transferred data.
 
 ### 4.2 Apple Intelligence (default)
 Summaries, recommendations, the book chat and cover recognition use Apple Intelligence **on your iPhone** by default. The data does not leave your device. Without Apple Intelligence, only these AI features are unavailable.
